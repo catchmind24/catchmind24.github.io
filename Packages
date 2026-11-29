@@ -1,0 +1,108 @@
+Package: com.catchmind.afreecatv++
+Version: 1.11.1
+Architecture: iphoneos-arm
+Maintainer: catchmind
+Installed-Size: 832
+Depends: mobilesubstrate
+Filename: debs/com.catchmind.afreecatv++_1.11.1_iphoneos-arm.deb
+Size: 184668
+MD5sum: 25de194c6308cb3a8ed0380ef442f367
+SHA1: a86ff02edda276b0e3565ed6d8d9e60c2cc8a1fa
+SHA256: 0b587060183f56c86b9f2d2b703dee45244d6db4d90df1d0caa70d72a4ea9f52
+Section: Tweaks
+Description: Removes all ads and unlocks extra features.
+Author: catchmind
+Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/46/51/c1/4651c16e-376f-c677-d600-b7e6c7c79053/AppIcon-0-0-1x_U007epad-0-0-sRGB-85-220.png/512x512bb.jpg
+Name: SOOP++
+Sileodepiction: https://catchmind24.github.io/depictions/SOOP++.json
+
+Package: com.catchmind.afreecatv++
+Version: 1.11.1
+Architecture: iphoneos-arm64
+Maintainer: catchmind
+Installed-Size: 832
+Depends: mobilesubstrate
+Filename: debs/com.catchmind.afreecatv++_1.11.1_iphoneos-arm64.deb
+Size: 185188
+MD5sum: e580bc0b5461795b5b30ee60dcc02059
+SHA1: 7caa14ceff38ef78a8868c3b3f4e13b54acf8b30
+SHA256: dd5159aee30a0f67df7c73dce686931b5c1841c42a7ca10133243f0fb80fbeef
+Section: Tweaks
+Description: Removes all ads and unlocks extra features.
+Author: catchmind
+Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/46/51/c1/4651c16e-376f-c677-d600-b7e6c7c79053/AppIcon-0-0-1x_U007epad-0-0-sRGB-85-220.png/512x512bb.jpg
+Name: SOOP++
+Sileodepiction: https://catchmind24.github.io/depictions/SOOP++.json
+
+Package: com.catchmind.afreecatv++
+Version: 1.11.1
+Architecture: iphoneos-arm64e
+Maintainer: catchmind
+Installed-Size: 832
+Depends: mobilesubstrate
+Filename: debs/com.catchmind.afreecatv++_1.11.1_iphoneos-arm64e.deb
+Size: 184736
+MD5sum: 4316d4ab50acf5574d5892c4b26d32b4
+SHA1: a0f51d236d8758855f6c51cf0179554e45c965f1
+SHA256: 5c84c18b4ce6447553b6d15906502e83e1c7584f22c65c694e914bc309fa5194
+Section: Tweaks
+Description: Removes all ads and unlocks extra features.
+Author: catchmind
+Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/46/51/c1/4651c16e-376f-c677-d600-b7e6c7c79053/AppIcon-0-0-1x_U007epad-0-0-sRGB-85-220.png/512x512bb.jpg
+Name: SOOP++
+Sileodepiction: https://catchmind24.github.io/depictions/SOOP++.json
+
+Package: com.catchmind.chzzk++
+Version: 1.0.5
+Architecture: iphoneos-arm
+Maintainer: catchmind
+Installed-Size: 320
+Depends: mobilesubstrate
+Filename: debs/com.catchmind.chzzk++_1.0.5_iphoneos-arm.deb
+Size: 52202
+MD5sum: b42471b832e3d21c2a079ed21fffedbc
+SHA1: f0575eb126369ddc1002ea4cc64300ce8da792c6
+SHA256: 338ed0d677743bdfdd6b8280dffbd8707b35649101b7449fc8d0591b3653b865
+Section: Tweaks
+Description: Remove ads from CHZZK
+Author: catchmind
+Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/b9/89/85b98911-4708-82d8-3dcf-5464a420239b/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg
+Name: CHZZK++
+Sileodepiction: https://catchmind24.github.io/depictions/CHZZK++.json
+
+Package: com.catchmind.chzzk++
+Version: 1.0.5
+Architecture: iphoneos-arm64
+Maintainer: catchmind
+Installed-Size: 320
+Depends: mobilesubstrate
+Filename: debs/com.catchmind.chzzk++_1.0.5_iphoneos-arm64.deb
+Size: 52406
+MD5sum: 7e59965e79bb7d2b749e4454bf2dfd86
+SHA1: 137eb84471532c8526e52d27f3b7f8a217c0b23f
+SHA256: 8319709839cf8994a3f098a37781b08aa8c300b615bbc43a69c00926f1876106
+Section: Tweaks
+Description: Remove ads from CHZZK
+Author: catchmind
+Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/b9/89/85b98911-4708-82d8-3dcf-5464a420239b/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg
+Name: CHZZK++
+Sileodepiction: https://catchmind24.github.io/depictions/CHZZK++.json
+
+Package: com.catchmind.chzzk++
+Version: 1.0.5
+Architecture: iphoneos-arm64e
+Maintainer: catchmind
+Installed-Size: 320
+Depends: mobilesubstrate
+Filename: debs/com.catchmind.chzzk++_1.0.5_iphoneos-arm64e.deb
+Size: 52380
+MD5sum: 9855f43f317f1eaeda95a827ae83528b
+SHA1: 21919bac5edc1e393caca7b41172aaf75a6d2183
+SHA256: a3add10fe8fc4f75fbab8d8face5d48718ddb0c717ba31ad0e98a48a464ef204
+Section: Tweaks
+Description: Remove ads from CHZZK
+Author: catchmind
+Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/b9/89/85b98911-4708-82d8-3dcf-5464a420239b/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg
+Name: CHZZK++
+Sileodepiction: https://catchmind24.github.io/depictions/CHZZK++.json
+

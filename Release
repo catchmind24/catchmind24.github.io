@@ -1,0 +1,21 @@
+Origin: catchmind
+Label: catchmind repo
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
+Components: main
+Description: catchmind Cydia/Sileo Repository
+MD5Sum:
+ a3e31cf1118a8f3024ded1e186c515b3 4283 Packages
+ 67c4bbb4f24624e93b64b3001c96c340 1134 Packages.gz
+SHA1:
+ 429a532e035e8a4dab0672890f5eef7b64c61bf8 4283 Packages
+ 5248f4629396be05894bf4494d99277ea5739dba 1134 Packages.gz
+SHA256:
+ 9812af1200cc7c7821435bac113ea40f60663f1dfe90065005df1b8d0d40bff7 4283 Packages
+ 02d857b8d8f48b5450ad9495d509bacb514dbd1b09979c08bf16f1b625b7ce28 1134 Packages.gz
+SHA512:
+ add09ac69f35888bb9ed99b7db18340395ccf1561908bf57fdd231aaa5dc3a72e89aa8b3e4c52761feb4eeaa58c9c0caf133a9f551175ad64e0add1fa2915b5c 4283 Packages
+ d4c2a3af65659146aa0889f7d647640dba59413b8686f11ab4d497b802788fd4a1c938003cd9ac8ccd55da3ff0099553cb0330aa595f7156510fdb0e5b6c28bd 1134 Packages.gz
+Date: Fri, 04 Dec 2026 23:33:19 UTC
