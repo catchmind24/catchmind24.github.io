@@ -1,0 +1,168 @@
+{
+    "minVersion": "0.4",
+    "class": "DepictionTabView",
+    "tagline": "Ad-free playback & more",
+    "tintColor": "#96918C",
+    "headerImage": "",
+    "tabs": [
+        {
+            "tabname": "Details",
+            "class": "DepictionStackView",
+            "tintColor": "#96918C",
+            "views": [
+                {
+                    "class": "DepictionHeaderView",
+                    "title": "Description",
+                    "useBoldText": true
+                },
+                {
+                    "class": "DepictionMarkdownView",
+                    "markdown": "Plays streams ad-free, with Multiview and live Preview.\n\nAlso removes the banners and Catch feed ads that normally slip through, and skips the age check on 19+ streams and VOD.\n\n**Also in SOOP++**\n- **Ghost Mode** — join chat as a guest so you don't appear in the viewer list, in every stream or only the streamers you choose\n- **Live Catch-up** — a playback buffer badge in the player; tap it to jump back toward live, or let it catch up automatically\n- **Entry quality** — pick the quality streams start in\n- **Hide AdBalloon banner** — no AdBalloon banner when you join a stream\n- **SOOP++ Settings** — turn each feature on or off at the top of the app's Settings, and check for updates",
+                    "useSpacing": true,
+                    "tintColor": "#96918C"
+                },
+                {
+                    "class": "DepictionSeparatorView"
+                },
+                {
+                    "class": "DepictionHeaderView",
+                    "title": "Information",
+                    "useBoldText": true
+                },
+                {
+                    "class": "DepictionTableTextView",
+                    "title": "Developer",
+                    "text": "catchmind"
+                },
+                {
+                    "class": "DepictionTableTextView",
+                    "title": "Compatibility",
+                    "text": "iOS 15.0 or later"
+                },
+                {
+                    "class": "DepictionMarkdownView",
+                    "markdown": "Works on rootful, rootless and roothide jailbreaks.",
+                    "useSpacing": true,
+                    "tintColor": "#96918C"
+                },
+                {
+                    "class": "DepictionSeparatorView"
+                },
+                {
+                    "class": "DepictionTableButtonView",
+                    "title": "Telegram",
+                    "action": "https://t.me/catchmind24",
+                    "openExternal": true,
+                    "tintColor": "#96918C"
+                },
+                {
+                    "class": "DepictionTableButtonView",
+                    "title": "IPAs",
+                    "action": "https://t.me/+HGl3y7g8p75kNzFh",
+                    "openExternal": true,
+                    "tintColor": "#96918C"
+                }
+            ]
+        },
+        {
+            "class": "DepictionStackView",
+            "tabname": "Changelog",
+            "tintColor": "#96918C",
+            "views": [
+                {
+                    "class": "DepictionStackView",
+                    "orientation": "landscape",
+                    "views": [
+                        {
+                            "class": "DepictionLabelView",
+                            "text": "1.11.1",
+                            "alignment": 0,
+                            "textColor": "#96918C",
+                            "fontWeight": "semibold",
+                            "useBottomMargin": false
+                        },
+                        {
+                            "class": "DepictionLabelView",
+                            "text": "Nov 29, 2026",
+                            "alignment": 2,
+                            "textColor": "#8E8E93",
+                            "useBottomMargin": false
+                        }
+                    ]
+                },
+                {
+                    "class": "DepictionMarkdownView",
+                    "markdown": "- New startup badge with an expandable card",
+                    "useSpacing": true
+                },
+                {
+                    "class": "DepictionSeparatorView"
+                },
+                {
+                    "class": "DepictionStackView",
+                    "orientation": "landscape",
+                    "views": [
+                        {
+                            "class": "DepictionLabelView",
+                            "text": "1.11.0",
+                            "alignment": 0,
+                            "textColor": "#96918C",
+                            "fontWeight": "semibold",
+                            "useBottomMargin": false
+                        },
+                        {
+                            "class": "DepictionLabelView",
+                            "text": "Nov 22, 2026",
+                            "alignment": 2,
+                            "textColor": "#8E8E93",
+                            "useBottomMargin": false
+                        }
+                    ]
+                },
+                {
+                    "class": "DepictionMarkdownView",
+                    "markdown": "- Added SOOP++ settings at the top of the app's Settings, with an option for each feature and an update check\n- Added Ghost Mode: join chat as a guest so you don't appear in the viewer list (all streams or selected streamers)\n- Added a playback buffer badge and Live Catch-up: tap to jump back toward live, with optional automatic catch-up and a one-time catch-up on entry\n- Added a preferred entry quality for streams\n- Added an option to hide the AdBalloon banner when you join a stream\n- Ghost Mode and catch-up notices now appear inside the player right away\n- Buffer and Ghost Mode badges now work in Multiview\n- Refreshed the startup card",
+                    "useSpacing": true
+                },
+                {
+                    "class": "DepictionSeparatorView"
+                },
+                {
+                    "class": "DepictionStackView",
+                    "orientation": "landscape",
+                    "views": [
+                        {
+                            "class": "DepictionLabelView",
+                            "text": "1.10.0",
+                            "alignment": 0,
+                            "textColor": "#96918C",
+                            "fontWeight": "semibold",
+                            "useBottomMargin": false
+                        },
+                        {
+                            "class": "DepictionLabelView",
+                            "text": "Nov 19, 2026",
+                            "alignment": 2,
+                            "textColor": "#8E8E93",
+                            "useBottomMargin": false
+                        }
+                    ]
+                },
+                {
+                    "class": "DepictionMarkdownView",
+                    "markdown": "- Enabled live Preview, including 19+ broadcasts\n- Enabled VOD Picture-in-Picture\n- Fixed adult verification bypass for VOD (login required)\n- Reworked ad removal: ads are now stopped at the app's own ad request instead of network/DNS blocking — lighter, with no empty ad placeholders",
+                    "useSpacing": true
+                },
+                {
+                    "class": "DepictionSeparatorView"
+                },
+                {
+                    "class": "DepictionTableButtonView",
+                    "title": "All Versions (22)",
+                    "action": "depiction-https://catchmind24.github.io/depictions/history/SOOP++.json",
+                    "tintColor": "#96918C"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,242 @@
+/* Shared by index.html and tweaks.html */
+
+:root {
+    --bg:        #0F0F0E;
+    --text:      #ECE9E4;
+    /* Ink (A): warm ink on warm black, no hue, no chips, no frames.
+       Contrast on --bg in brackets:
+       --text   what you act on: names, row titles            (15:1)
+       --text-soft  body copy inside the catalog panels      (9:1)
+       --text-dim   text you read: second line, meta, links  (5.6:1)
+       --text-quiet structure only: versions, footer marks   (3.3:1)
+       Emphasis is brightness: hover turns a title white. */
+    --text-soft:  rgba(236,233,228,.74);
+    --text-dim:   #8F8B85;
+    --text-quiet: #6C6964;
+    --accent:     #FFFFFF;
+    --accent-45:  rgba(236,233,228,.45);
+    --accent-12:  rgba(236,233,228,.12);
+    --accent-08:  rgba(236,233,228,.06);
+    --accent-quiet: #8F8B85;
+    --line:      #1E1D1C;
+    --fill:      rgba(236,233,228,.03);
+    --fill-2:    rgba(236,233,228,.05);
+    --ease:      cubic-bezier(.33,1,.68,1);
+}
+
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+
+html{
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+    text-size-adjust:100%;
+    scrollbar-width:thin;
+    scrollbar-color:var(--fill-2) transparent;
+}
+
+::selection{background:var(--accent-12);color:var(--text)}
+
+body{
+    font-family:'Inter',-apple-system,BlinkMacSystemFont,system-ui,sans-serif;
+    background:var(--bg);
+    color:var(--text);
+    min-height:100vh;
+    min-height:100dvh;
+    overflow-x:hidden;
+    line-height:1.6;
+}
+
+/* ── Container ── */
+/* One screen tall. Whatever height the screen has left over is shared out,
+   not fixed: 1 part above the name (::before), 1.25 parts between the content
+   and the footer (the footer grows and keeps its text on the bottom edge).
+   So every phone shows the same proportions; a long page (tweaks) has nothing
+   left over and simply scrolls. */
+.ctn{
+    position:relative;
+    z-index:2;
+    display:flex;
+    flex-direction:column;
+    min-height:100vh;
+    min-height:100dvh;
+    max-width:440px;
+    margin:0 auto;
+    padding:calc(48px + env(safe-area-inset-top)) max(24px,env(safe-area-inset-left)) calc(48px + env(safe-area-inset-bottom));
+}
+
+.ctn::before{content:'';flex:1 1 0}
+
+/* ── Header: the mark signs the name; the line under it is the only large type ── */
+.header{margin-bottom:52px}
+
+.brand{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+/* the line-only mark (no plate): the page is already its ground */
+.brand img{
+    display:block;
+    width:26px;height:26px;
+    margin-left:-2.5px; /* the file's own margin (92/960), so the lines start on the text edge */
+}
+
+.brand-name{
+    font-size:.9375rem;
+    font-weight:400;
+    letter-spacing:-.01em;
+    line-height:1.4;
+}
+
+.lede{
+    margin-top:18px;
+    font-size:1.375rem;
+    font-weight:300;
+    line-height:1.35;
+    letter-spacing:-.02em;
+}
+.lede span{color:var(--text-dim)}
+
+/* tweaks.html: page name and its line */
+.name{
+    font-size:1.375rem;
+    font-weight:300;
+    letter-spacing:-.02em;
+    line-height:1.35;
+}
+
+.tagline{
+    margin-top:4px;
+    font-size:.875rem;
+    color:var(--text-dim);
+    line-height:1.6;
+}
+
+/* ── Section ── */
+.section{margin-bottom:36px}
+
+.section-head{
+    display:flex;
+    flex-wrap:wrap;
+    align-items:baseline;
+    justify-content:space-between;
+    gap:4px 12px;
+    margin-bottom:10px;
+}
+
+.section-label,
+.section-meta{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:.6875rem;
+    font-weight:400;
+    color:var(--text-dim);
+    letter-spacing:0;
+    white-space:nowrap;
+}
+.section-label{user-select:none}
+
+/* ── Items: a line of text between hairlines ── */
+.list{border-bottom:1px solid var(--line)}
+
+.item{
+    display:flex;
+    align-items:baseline;
+    justify-content:space-between;
+    gap:12px;
+    min-height:56px;
+    padding:16px 0;
+    border-top:1px solid var(--line);
+    color:var(--text);
+    text-decoration:none;
+    -webkit-tap-highlight-color:transparent;
+}
+
+.item-solo{border-top:0;padding-top:0;min-height:0}
+
+.item-title{
+    font-size:1rem;
+    font-weight:400;
+    transition:color .2s ease;
+}
+
+.item-meta{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:.6875rem;
+    color:var(--text-dim);
+    white-space:nowrap;
+    transition:color .2s ease;
+}
+
+.item:hover .item-title,.item:active .item-title,
+.item:hover .item-meta,.item:active .item-meta{color:var(--accent)}
+
+/* the disclosure arrow tweaks.html draws in its list */
+.row-arr{
+    flex-shrink:0;
+    width:14px;height:14px;
+    color:var(--text);
+    opacity:.28;
+    transition:transform .3s var(--ease),color .25s ease,opacity .25s ease;
+}
+
+.more{margin-top:36px}
+
+/* ── Footer: year on the left, elsewhere on the right ── */
+.footer{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:space-between;
+    align-items:baseline;
+    gap:8px 16px;
+    flex:1.25 1 0;
+    align-content:flex-end;
+    padding-top:64px;
+    font-family:'IBM Plex Mono',monospace;
+    font-size:.6875rem;
+    font-variant-numeric:tabular-nums;
+    color:var(--text-dim);
+}
+
+.footer nav{display:flex;gap:18px}
+
+.footer a{
+    color:#A6A29C;
+    text-decoration:none;
+    padding:6px 0;
+    transition:color .2s ease;
+    -webkit-tap-highlight-color:transparent;
+}
+.footer a:hover,.footer a:active{color:var(--accent)}
+
+/* ── Reveal — JS-gated so no-JS still renders ── */
+.js [data-reveal]{opacity:0;transform:translateY(8px)}
+
+.js [data-reveal].shown{
+    opacity:1;
+    transform:none;
+    transition:opacity .7s var(--ease),transform .7s var(--ease);
+}
+
+:focus-visible{
+    outline:1.5px solid var(--accent-45);
+    outline-offset:2px;
+}
+
+::-webkit-scrollbar{width:4px}
+::-webkit-scrollbar-track{background:transparent}
+::-webkit-scrollbar-thumb{background:var(--fill-2);border-radius:2px}
+
+@media(max-width:520px){
+    .ctn{padding:calc(32px + env(safe-area-inset-top)) max(24px,env(safe-area-inset-left)) calc(28px + env(safe-area-inset-bottom))}
+    .header{margin-bottom:56px}
+    .footer{padding-top:56px}
+}
+
+@media(prefers-reduced-motion:reduce){
+    *,*::before,*::after{
+        animation-duration:.01ms!important;
+        transition-duration:.01ms!important;
+    }
+    .js [data-reveal]{opacity:1;transform:none}
+}

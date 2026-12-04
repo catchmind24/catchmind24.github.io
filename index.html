@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#0F0F0E">
+    <meta name="color-scheme" content="dark">
+    <title>catchmind</title>
+    <meta name="description" content="catchmind — jailbreak tweaks and modifications for iOS.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="catchmind">
+    <meta property="og:description" content="Jailbreak tweaks and modifications for iOS.">
+    <meta property="og:url" content="https://catchmind24.github.io">
+    <meta property="og:image" content="https://catchmind24.github.io/CydiaIcon.png">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" type="image/png" href="assets/profile-80.png">
+    <link rel="apple-touch-icon" href="assets/profile-180.png">
+    <script>document.documentElement.classList.add('js')</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+
+    <main class="ctn">
+
+        <header class="header" data-reveal>
+            <div class="brand">
+                <img src="assets/profile_nobg.png" alt="" width="26" height="26">
+                <h1 class="brand-name">catchmind</h1>
+            </div>
+            <p class="lede">Jailbreak tweaks<br><span>and modifications for iOS.</span></p>
+        </header>
+
+        <!-- Repository -->
+        <section class="section" data-reveal aria-labelledby="h-repo">
+            <div class="section-head">
+                <h2 class="section-label" id="h-repo">Add the repository</h2>
+                <span class="section-meta">Rootful · Rootless · RootHide</span>
+            </div>
+            <div class="list">
+                <a href="sileo://source/https://catchmind24.github.io" class="item">
+                    <span class="item-title">Sileo</span>
+                    <span class="item-meta">recommended</span>
+                </a>
+                <a href="zbra://sources/add/https://catchmind24.github.io" class="item">
+                    <span class="item-title">Zebra</span>
+                </a>
+                <a href="apt-repo://https://catchmind24.github.io" class="item" id="saily"
+                   data-irisin="irisin://repository/add?url=https%3A%2F%2Fcatchmind24.github.io">
+                    <span class="item-title">Saily</span>
+                </a>
+                <a href="cydia://url/https://cydia.saurik.com/api/share#?source=https://catchmind24.github.io" class="item">
+                    <span class="item-title">Cydia</span>
+                </a>
+            </div>
+            <!-- what's inside: the catalog lives on its own page -->
+            <a href="tweaks.html" class="item item-solo more">
+                <span class="item-title" id="twCount">Browse tweaks</span>
+                <span class="item-meta" id="twSub">→</span>
+            </a>
+        </section>
+
+        <footer class="footer" data-reveal>
+            <p>© 2021–2026</p>
+            <nav aria-label="Elsewhere">
+                <a href="https://t.me/catchmind24" target="_blank" rel="noopener noreferrer">Telegram</a>
+                <a href="https://t.me/+HGl3y7g8p75kNzFh" target="_blank" rel="noopener noreferrer">IPAs</a>
+            </nav>
+        </footer>
+
+    </main>
+
+    <script>
+    (()=>{
+        'use strict';
+
+        const hasMotion = !matchMedia('(prefers-reduced-motion:reduce)').matches;
+        /* ── Saily: version 5 is named Irisin and only knows irisin://; older Saily
+              only knows apt-repo://. Try the new one, and if nothing took the page
+              away, fall back to the old link (the href, which also covers no-JS). ── */
+        const saily = document.getElementById('saily');
+        saily.addEventListener('click', e => {
+            e.preventDefault();
+            let left = false;
+            const away = () => { left = true };
+            document.addEventListener('visibilitychange', away, {once:true});
+            window.addEventListener('pagehide', away, {once:true});
+            location.href = saily.dataset.irisin;
+            setTimeout(() => {
+                document.removeEventListener('visibilitychange', away);
+                if(!left && !document.hidden) location.href = saily.href;
+            }, 1500);
+        });
+
+        /* ── Browse row: how many tweaks and when the newest build landed ── */
+        const DAY = 864e5;
+        function ago(iso){
+            const days = Math.floor((Date.now() - Date.parse(iso + 'T00:00:00Z')) / DAY);
+            if(days < 1) return 'today';
+            if(days < 2) return 'yesterday';
+            if(days < 7) return days + ' days ago';
+            if(days < 31){ const w = Math.floor(days / 7); return w + (w === 1 ? ' week ago' : ' weeks ago') }
+            return new Date(iso + 'T00:00:00Z').toLocaleDateString('en-US', {month:'short', year:'numeric', timeZone:'UTC'});
+        }
+
+        Promise.all([
+            fetch('Packages', {cache:'no-cache'}).then(r => r.ok ? r.text() : Promise.reject(r.status)),
+            fetch('released.json', {cache:'no-cache'}).then(r => r.ok ? r.json() : {}).catch(() => ({})),
+        ]).then(([text, released]) => {
+            const ids = [...new Set((text.match(/^Package:\s*(.+)$/gm) || []).map(l => l.replace(/^Package:\s*/, '').trim()))];
+            if(!ids.length) return;
+            const newest = ids.map(id => released[id]).filter(Boolean).sort().pop();
+            document.getElementById('twCount').textContent = ids.length + ' tweaks';
+            document.getElementById('twSub').textContent = (newest ? 'updated ' + ago(newest) + ' ' : '') + '→';
+        }).catch(() => {});
+
+        /* ── Reveal — staggered rise ── */
+        const reveals = document.querySelectorAll('[data-reveal]');
+        if(hasMotion && 'IntersectionObserver' in window){
+            const order = new Map();
+            reveals.forEach((n, i) => order.set(n, i));
+            const obs = new IntersectionObserver(entries => {
+                entries.forEach(e => {
+                    if(!e.isIntersecting) return;
+                    setTimeout(() => e.target.classList.add('shown'), 80 + (order.get(e.target) || 0) * 100);
+                    obs.unobserve(e.target);
+                });
+            }, {threshold:.05});
+            reveals.forEach(n => obs.observe(n));
+        } else {
+            reveals.forEach(n => n.classList.add('shown'));
+        }
+    })();
+    </script>
+</body>
+</html>
