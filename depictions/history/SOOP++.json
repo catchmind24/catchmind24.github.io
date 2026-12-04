@@ -264,7 +264,7 @@
         },
         {
             "class": "DepictionMarkdownView",
-            "markdown": "- Merged Quick View Plus and Adult Authorization Bypass\n- Added support for iOS 26",
+            "markdown": "- Brought ad-free playback and the 19+ age check skip back into SOOP++\n- Added support for iOS 26",
             "useSpacing": true
         },
         {
@@ -322,7 +322,7 @@
         },
         {
             "class": "DepictionMarkdownView",
-            "markdown": "- Separated Quick View Plus and Adult Authorization Bypass, excluding Remove Ads",
+            "markdown": "- Moved ad-free playback and the 19+ age check skip into separate tweaks; ad removal stays in SOOP++",
             "useSpacing": true
         },
         {
