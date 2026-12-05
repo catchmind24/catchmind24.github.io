@@ -75,6 +75,35 @@
                     "views": [
                         {
                             "class": "DepictionLabelView",
+                            "text": "1.12.1",
+                            "alignment": 0,
+                            "textColor": "#96918C",
+                            "fontWeight": "semibold",
+                            "useBottomMargin": false
+                        },
+                        {
+                            "class": "DepictionLabelView",
+                            "text": "Dec 5, 2026",
+                            "alignment": 2,
+                            "textColor": "#8E8E93",
+                            "useBottomMargin": false
+                        }
+                    ]
+                },
+                {
+                    "class": "DepictionMarkdownView",
+                    "markdown": "- Refreshed the startup badge",
+                    "useSpacing": true
+                },
+                {
+                    "class": "DepictionSeparatorView"
+                },
+                {
+                    "class": "DepictionStackView",
+                    "orientation": "landscape",
+                    "views": [
+                        {
+                            "class": "DepictionLabelView",
                             "text": "1.12.0",
                             "alignment": 0,
                             "textColor": "#96918C",
@@ -128,37 +157,8 @@
                     "class": "DepictionSeparatorView"
                 },
                 {
-                    "class": "DepictionStackView",
-                    "orientation": "landscape",
-                    "views": [
-                        {
-                            "class": "DepictionLabelView",
-                            "text": "1.11.0",
-                            "alignment": 0,
-                            "textColor": "#96918C",
-                            "fontWeight": "semibold",
-                            "useBottomMargin": false
-                        },
-                        {
-                            "class": "DepictionLabelView",
-                            "text": "Nov 22, 2026",
-                            "alignment": 2,
-                            "textColor": "#8E8E93",
-                            "useBottomMargin": false
-                        }
-                    ]
-                },
-                {
-                    "class": "DepictionMarkdownView",
-                    "markdown": "- Added SOOP++ settings at the top of the app's Settings, with an option for each feature and an update check\n- Added Ghost Mode: join chat as a guest so you don't appear in the viewer list (all streams or selected streamers)\n- Added a playback buffer badge and Live Catch-up: tap to jump back toward live, with optional automatic catch-up and a one-time catch-up on entry\n- Added a preferred entry quality for streams\n- Added an option to hide the AdBalloon banner when you join a stream\n- Ghost Mode and catch-up notices now appear inside the player right away\n- Buffer and Ghost Mode badges now work in Multiview\n- Refreshed the startup card",
-                    "useSpacing": true
-                },
-                {
-                    "class": "DepictionSeparatorView"
-                },
-                {
                     "class": "DepictionTableButtonView",
-                    "title": "All Versions (23)",
+                    "title": "All Versions (24)",
                     "action": "depiction-https://catchmind24.github.io/depictions/history/SOOP++.json",
                     "tintColor": "#96918C"
                 }
