@@ -15,7 +15,7 @@
     <meta name="twitter:card" content="summary">
     <link rel="icon" type="image/png" href="assets/profile-80.png">
     <link rel="apple-touch-icon" href="assets/profile-180.png">
-    <script>document.documentElement.classList.add('js')</script>
+    <script>document.documentElement.classList.add('js','m');setTimeout(()=>document.documentElement.classList.add('go'),1500);setTimeout(()=>document.documentElement.classList.add('go2'),5000)</script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
@@ -208,20 +208,25 @@
 
     <main class="ctn">
 
-        <header class="header" data-reveal>
-            <a class="back" href="./"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>catchmind</a>
-            <h1 class="name">Tweaks</h1>
-            <p class="tagline"><span id="count">All tweaks</span>. Tap one for details.</p>
-            <p class="facts" id="facts" hidden></p>
+        <header class="header">
+            <a class="back" data-in style="--d:0s" href="./"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>catchmind</a>
+            <div class="hero hero-page">
+                <span class="sym" data-in style="--d:.04s"><svg width="44" height="52" viewBox="0 0 44 52" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 4V48M22 4V48M34 4V48"></path><circle class="knob" cx="10" cy="36" r="3.5" fill="var(--bg)" style="--from:-10px;--d:0.12s"></circle><circle class="knob" cx="22" cy="16" r="3.5" fill="var(--bg)" style="--from:10px;--d:0.17s"></circle><circle class="knob" cx="34" cy="28" r="3.5" fill="var(--bg)" style="--from:-2px;--d:0.22s"></circle></svg></span>
+                <div data-in style="--d:.08s">
+                    <h1 class="name">Tweaks</h1>
+                    <p class="tagline"><span id="count">All tweaks</span>. Tap one for details.</p>
+                </div>
+            </div>
+            <p class="facts" id="facts" data-later hidden></p>
         </header>
 
         <noscript><p class="note">This list needs JavaScript. The repository itself works without it.</p></noscript>
 
         <!-- one section per category, built from the list (depiction "category", else App tweaks / Utilities) -->
-        <div id="groups"></div>
+        <div id="groups" data-later></div>
 
         <!-- after the list, the way to get them -->
-        <section class="section" data-reveal id="secInstall" hidden>
+        <section class="section" id="secInstall" data-later hidden>
             <div class="list">
                 <a href="./" class="item">
                     <span class="item-title">Add the repository</span>
@@ -230,9 +235,9 @@
             </div>
         </section>
 
-        <p class="note" id="failed" hidden>Couldn't load the package list. Try again in a moment.</p>
+        <p class="note" id="failed" data-later hidden>Couldn't load the package list. Try again in a moment.</p>
 
-        <footer class="footer" data-reveal>
+        <footer class="footer" data-later>
             <p>© 2021–2026</p>
             <nav aria-label="Elsewhere">
                 <a href="https://t.me/catchmind24" target="_blank" rel="noopener noreferrer">Telegram</a>
@@ -249,6 +254,22 @@
         const hasMotion = true;   // the site plays its motion whatever the reduce-motion setting (2026-12-05)
         const isIOS = /iPhone|iPad|iPod/.test(navigator.userAgent)
             || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+
+        /* ── Entrance: like the index — the header once the web fonts are in (at most 0.5s wait),
+              then the list as one block once it has loaded, never before 300ms after the header ── */
+        const root = document.documentElement;
+        let headerAt = 0;
+        const fontsIn = document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve();
+        const headerIn = Promise.race([fontsIn, new Promise(r => setTimeout(r, 500))]).then(() => {
+            headerAt = performance.now() + 20;
+            setTimeout(() => root.classList.add('go'), 20);
+        });
+        function showList(){
+            headerIn.then(() => setTimeout(() => root.classList.add('go2'),
+                                           Math.max(0, headerAt + 300 - performance.now())));
+        }
+        setTimeout(showList, 4000);   // a slow list: the footer still comes, the list joins when it arrives
+
         const ARROW = '<svg class="row-arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>';
         const EAGER_ICONS = 8;   // roughly the first screen; the rest load as they scroll in
 
@@ -475,7 +496,6 @@
                 names.forEach((name, i) => {
                     const ps = all.filter(p => cat(p) === name);
                     const sec = el('section', 'section');
-                    sec.dataset.reveal = '';
                     sec.setAttribute('aria-labelledby', 'h-cat' + i);
                     const head = el('div', 'section-head');
                     const h = el('h2', 'section-label', name);
@@ -487,12 +507,12 @@
                     groups.append(sec);
                 });
                 document.getElementById('secInstall').hidden = false;
-                reveal();
+                showList();
                 openFromHash();
             })
             .catch(() => {
                 document.getElementById('failed').hidden = false;
-                reveal();
+                showList();
             });
 
         /* ── tweaks.html#soop opens SOOP++ and brings it into view ── */
@@ -501,27 +521,10 @@
             const d = id && document.getElementById(id);
             if(!d || d.tagName !== 'DETAILS') return;
             d.open = true;
-            d.closest('[data-reveal]')?.classList.add('shown');
             requestAnimationFrame(() => d.scrollIntoView({block:'start', behavior: hasMotion ? 'smooth' : 'auto'}));
         }
         window.addEventListener('hashchange', openFromHash);
 
-        /* ── Reveal — staggered rise ── */
-        function reveal(){
-            const nodes = [...document.querySelectorAll('[data-reveal]')].filter(n => !n.hidden);
-            if(!hasMotion || !('IntersectionObserver' in window)){
-                nodes.forEach(n => n.classList.add('shown'));
-                return;
-            }
-            const obs = new IntersectionObserver(entries => {
-                entries.forEach(e => {
-                    if(!e.isIntersecting) return;
-                    setTimeout(() => e.target.classList.add('shown'), 80 + nodes.indexOf(e.target) * 100);
-                    obs.unobserve(e.target);
-                });
-            }, {threshold:.05});
-            nodes.forEach(n => obs.observe(n));
-        }
     })();
     </script>
 </body>
