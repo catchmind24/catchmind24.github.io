@@ -209,15 +209,6 @@ body{
 }
 .footer a:hover,.footer a:active{color:var(--accent)}
 
-/* ── Reveal — JS-gated so no-JS still renders ── */
-.js [data-reveal]{opacity:0;transform:translateY(8px)}
-
-.js [data-reveal].shown{
-    opacity:1;
-    transform:none;
-    transition:opacity .7s var(--ease),transform .7s var(--ease);
-}
-
 :focus-visible{
     outline:1.5px solid var(--accent-45);
     outline-offset:2px;
@@ -244,9 +235,10 @@ body{
 .shackle{stroke-dasharray:var(--open) 200}
 .scr{color:var(--text-quiet)}
 
-/* ── Entrance (index only): once, under a second, whatever the device's
+/* ── Entrance (index and tweaks.html): once, under a second, whatever the device's
       reduce-motion setting. Top settles first, then the rest as one block.
-      catchmindb: the lock clicks open and its scrambled line resolves. ── */
+      catchmindb: the lock clicks open (index: and its scrambled line resolves).
+      tweaks.html: the list is [data-later] — it rises as one block when it has loaded (.go2). ── */
 .m [data-in]{opacity:0;transform:translateY(6px)}
 .m.go [data-in],.m.go .knob{will-change:transform,opacity}
 .m.go [data-in]{opacity:1;transform:none;transition:opacity .45s var(--ease) var(--d,0s),transform .45s var(--ease) var(--d,0s)}
@@ -256,3 +248,6 @@ body{
 .m.go .shackle{stroke-dasharray:var(--open) 200;transition:stroke-dasharray .26s cubic-bezier(.5,0,.2,1) var(--d,0s)}
 .m.go .lockbody{animation:cmClick .16s ease-out calc(var(--d,0s) + .06s)}
 @keyframes cmClick{40%{transform:translateY(.9px)}}
+.m [data-later]{opacity:0;transform:translateY(6px)}
+.m.go2 [data-later]{opacity:1;transform:none;transition:opacity .45s var(--ease),transform .45s var(--ease)}
+.hero-page{margin-top:0}
