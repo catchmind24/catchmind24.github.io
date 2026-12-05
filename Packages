@@ -1,52 +1,52 @@
 Package: com.catchmind.afreecatv++
-Version: 1.11.1
+Version: 1.12.0
 Architecture: iphoneos-arm
 Maintainer: catchmind
-Installed-Size: 832
+Installed-Size: 848
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.afreecatv++_1.11.1_iphoneos-arm.deb
-Size: 184668
-MD5sum: 25de194c6308cb3a8ed0380ef442f367
-SHA1: a86ff02edda276b0e3565ed6d8d9e60c2cc8a1fa
-SHA256: 0b587060183f56c86b9f2d2b703dee45244d6db4d90df1d0caa70d72a4ea9f52
+Filename: debs/com.catchmind.afreecatv++_1.12.0_iphoneos-arm.deb
+Size: 189232
+MD5sum: 14fbebf65ae6ba8390ac4ac8412fea40
+SHA1: f8e752efaf81a936e3c7fcd00aeb14c50a36ffec
+SHA256: 8fffce8865c0601f2c5315717d324c6df2a57988f3fe4759c0ff728367271bfa
 Section: Tweaks
-Description: Removes all ads and unlocks extra features.
+Description: Plays streams ad-free, with Multiview and live Preview.
 Author: catchmind
 Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/46/51/c1/4651c16e-376f-c677-d600-b7e6c7c79053/AppIcon-0-0-1x_U007epad-0-0-sRGB-85-220.png/512x512bb.jpg
 Name: SOOP++
 Sileodepiction: https://catchmind24.github.io/depictions/SOOP++.json
 
 Package: com.catchmind.afreecatv++
-Version: 1.11.1
+Version: 1.12.0
 Architecture: iphoneos-arm64
 Maintainer: catchmind
-Installed-Size: 832
+Installed-Size: 848
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.afreecatv++_1.11.1_iphoneos-arm64.deb
-Size: 185188
-MD5sum: e580bc0b5461795b5b30ee60dcc02059
-SHA1: 7caa14ceff38ef78a8868c3b3f4e13b54acf8b30
-SHA256: dd5159aee30a0f67df7c73dce686931b5c1841c42a7ca10133243f0fb80fbeef
+Filename: debs/com.catchmind.afreecatv++_1.12.0_iphoneos-arm64.deb
+Size: 189656
+MD5sum: b02875d4f417a376becb0536b33a78a0
+SHA1: 186dee69b45ea966a082893135d19450e57ba6ed
+SHA256: a9abb3623075df8c1ae90dd8e5ef8cfb29914ffa1ed2e84394d8486ac625205b
 Section: Tweaks
-Description: Removes all ads and unlocks extra features.
+Description: Plays streams ad-free, with Multiview and live Preview.
 Author: catchmind
 Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/46/51/c1/4651c16e-376f-c677-d600-b7e6c7c79053/AppIcon-0-0-1x_U007epad-0-0-sRGB-85-220.png/512x512bb.jpg
 Name: SOOP++
 Sileodepiction: https://catchmind24.github.io/depictions/SOOP++.json
 
 Package: com.catchmind.afreecatv++
-Version: 1.11.1
+Version: 1.12.0
 Architecture: iphoneos-arm64e
 Maintainer: catchmind
-Installed-Size: 832
+Installed-Size: 848
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.afreecatv++_1.11.1_iphoneos-arm64e.deb
-Size: 184736
-MD5sum: 4316d4ab50acf5574d5892c4b26d32b4
-SHA1: a0f51d236d8758855f6c51cf0179554e45c965f1
-SHA256: 5c84c18b4ce6447553b6d15906502e83e1c7584f22c65c694e914bc309fa5194
+Filename: debs/com.catchmind.afreecatv++_1.12.0_iphoneos-arm64e.deb
+Size: 189580
+MD5sum: c8ec7b042819d4a943d51835c8391c10
+SHA1: e99024b62aa9c44107fc59d49a80adc41fb3b7df
+SHA256: a978fa34aa56970a0716a36d92a071912fe63565aa19cd19ea5abbb24920eb98
 Section: Tweaks
-Description: Removes all ads and unlocks extra features.
+Description: Plays streams ad-free, with Multiview and live Preview.
 Author: catchmind
 Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/46/51/c1/4651c16e-376f-c677-d600-b7e6c7c79053/AppIcon-0-0-1x_U007epad-0-0-sRGB-85-220.png/512x512bb.jpg
 Name: SOOP++
