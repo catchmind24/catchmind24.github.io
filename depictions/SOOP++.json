@@ -17,7 +17,7 @@
                 },
                 {
                     "class": "DepictionMarkdownView",
-                    "markdown": "Plays streams ad-free, with Multiview and live Preview.\n\nAlso removes the banners and Catch feed ads that normally slip through, and skips the age check on 19+ streams and VOD.\n\n**Also in SOOP++**\n- **Ghost Mode** — join chat as a guest so you don't appear in the viewer list, in every stream or only the streamers you choose\n- **Live Catch-up** — a playback buffer badge in the player; tap it to jump back toward live, or let it catch up automatically\n- **Entry quality** — pick the quality streams start in\n- **Hide AdBalloon banner** — no AdBalloon banner when you join a stream\n- **SOOP++ Settings** — turn each feature on or off at the top of the app's Settings, and check for updates",
+                    "markdown": "Plays streams ad-free, with Multiview and live Preview.\n\nAlso removes the banners and Catch feed ads that normally slip through, and skips the age check on 19+ streams and VOD.\n\n**Also in SOOP++**\n- **Ghost Mode** — join chat as a guest so you don't appear in the viewer list, in every stream or only the streamers you choose\n- **Live Catch-up** — a playback buffer badge in the player; tap it to jump back toward live, or let it catch up automatically\n- **Entry quality** — pick the quality streams start in\n- **Hide AdBalloon banner** — no AdBalloon banner when you join a stream\n- **Hide Time Machine slider** — no unplayable Time Machine slider on subscription-only streams\n- **SOOP++ Settings** — Features and Cleanup at the top of the app's Settings, a toggle for each, and an update check",
                     "useSpacing": true,
                     "tintColor": "#96918C"
                 },
@@ -69,6 +69,35 @@
             "tabname": "Changelog",
             "tintColor": "#96918C",
             "views": [
+                {
+                    "class": "DepictionStackView",
+                    "orientation": "landscape",
+                    "views": [
+                        {
+                            "class": "DepictionLabelView",
+                            "text": "1.12.0",
+                            "alignment": 0,
+                            "textColor": "#96918C",
+                            "fontWeight": "semibold",
+                            "useBottomMargin": false
+                        },
+                        {
+                            "class": "DepictionLabelView",
+                            "text": "Dec 5, 2026",
+                            "alignment": 2,
+                            "textColor": "#8E8E93",
+                            "useBottomMargin": false
+                        }
+                    ]
+                },
+                {
+                    "class": "DepictionMarkdownView",
+                    "markdown": "- Split SOOP++ settings into Features and Cleanup\n- Added separate toggles for Multiview, Preview and VOD Picture-in-Picture\n- Added an option to hide the Time Machine slider on subscription-only streams",
+                    "useSpacing": true
+                },
+                {
+                    "class": "DepictionSeparatorView"
+                },
                 {
                     "class": "DepictionStackView",
                     "orientation": "landscape",
@@ -128,37 +157,8 @@
                     "class": "DepictionSeparatorView"
                 },
                 {
-                    "class": "DepictionStackView",
-                    "orientation": "landscape",
-                    "views": [
-                        {
-                            "class": "DepictionLabelView",
-                            "text": "1.10.0",
-                            "alignment": 0,
-                            "textColor": "#96918C",
-                            "fontWeight": "semibold",
-                            "useBottomMargin": false
-                        },
-                        {
-                            "class": "DepictionLabelView",
-                            "text": "Nov 19, 2026",
-                            "alignment": 2,
-                            "textColor": "#8E8E93",
-                            "useBottomMargin": false
-                        }
-                    ]
-                },
-                {
-                    "class": "DepictionMarkdownView",
-                    "markdown": "- Enabled live Preview, including 19+ broadcasts\n- Enabled VOD Picture-in-Picture\n- Fixed adult verification bypass for VOD (login required)\n- Reworked ad removal: ads are now stopped at the app's own ad request instead of network/DNS blocking — lighter, with no empty ad placeholders",
-                    "useSpacing": true
-                },
-                {
-                    "class": "DepictionSeparatorView"
-                },
-                {
                     "class": "DepictionTableButtonView",
-                    "title": "All Versions (22)",
+                    "title": "All Versions (23)",
                     "action": "depiction-https://catchmind24.github.io/depictions/history/SOOP++.json",
                     "tintColor": "#96918C"
                 }

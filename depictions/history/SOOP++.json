@@ -15,6 +15,35 @@
             "views": [
                 {
                     "class": "DepictionLabelView",
+                    "text": "1.12.0",
+                    "alignment": 0,
+                    "textColor": "#96918C",
+                    "fontWeight": "semibold",
+                    "useBottomMargin": false
+                },
+                {
+                    "class": "DepictionLabelView",
+                    "text": "Dec 5, 2026",
+                    "alignment": 2,
+                    "textColor": "#8E8E93",
+                    "useBottomMargin": false
+                }
+            ]
+        },
+        {
+            "class": "DepictionMarkdownView",
+            "markdown": "- Split SOOP++ settings into Features and Cleanup\n- Added separate toggles for Multiview, Preview and VOD Picture-in-Picture\n- Added an option to hide the Time Machine slider on subscription-only streams",
+            "useSpacing": true
+        },
+        {
+            "class": "DepictionSeparatorView"
+        },
+        {
+            "class": "DepictionStackView",
+            "orientation": "landscape",
+            "views": [
+                {
+                    "class": "DepictionLabelView",
                     "text": "1.11.1",
                     "alignment": 0,
                     "textColor": "#96918C",
