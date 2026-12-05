@@ -21,6 +21,11 @@
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/site.css">
     <style>
+        /* a list page starts at the top, however short the list (the index sits low on purpose; this one doesn't),
+           so both repositories' pages share one layout. The footer still goes to the bottom */
+        .ctn::before{flex:0 0 0}
+        .footer{margin-top:auto}
+
         .back{
             display:inline-flex;
             align-items:center;
