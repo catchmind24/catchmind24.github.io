@@ -466,7 +466,7 @@
 
                 // Sections: what the tweak does — the depiction's "category" (web only, like "tagline"), in CATEGORIES order;
                 // a tweak without one falls back to its Section: App tweaks, or Utilities for the rest.
-                const CATEGORIES = ['App tweaks', 'Utilities'];   // this repo sets no categories yet; catchmindb lists its own
+                const CATEGORIES = ['App tweaks', 'Utilities'];
                 const cat = p => (p.dep && p.dep.category) || ((p.section || 'Tweaks') === 'Tweaks' ? 'App tweaks' : 'Utilities');
                 const names = [...new Set(all.map(cat))].sort((a, b) =>
                     ((CATEGORIES.indexOf(a) + 1) || 90) - ((CATEGORIES.indexOf(b) + 1) || 90) || a.localeCompare(b));
