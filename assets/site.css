@@ -233,10 +233,26 @@ body{
     .footer{padding-top:56px}
 }
 
-@media(prefers-reduced-motion:reduce){
-    *,*::before,*::after{
-        animation-duration:.01ms!important;
-        transition-duration:.01ms!important;
-    }
-    .js [data-reveal]{opacity:1;transform:none}
-}
+
+/* ── Headline symbol: what this repository does, beside the large line.
+      catchmind = sliders (tweaks), catchmindb = an open lock (unlocks).
+      Same size and stroke as each other; the line next to it is unchanged. ── */
+.hero{display:flex;align-items:flex-end;gap:16px;margin-top:22px}
+.hero .lede{margin-top:0}
+.sym{display:block;flex:none;color:var(--text)}
+.sym svg{display:block;overflow:visible}
+.shackle{stroke-dasharray:var(--open) 200}
+.scr{color:var(--text-quiet)}
+
+/* ── Entrance (index only): once, under a second, whatever the device's
+      reduce-motion setting. Top settles first, then the rest as one block.
+      catchmindb: the lock clicks open and its scrambled line resolves. ── */
+.m [data-in]{opacity:0;transform:translateY(6px)}
+.m.go [data-in],.m.go .knob{will-change:transform,opacity}
+.m.go [data-in]{opacity:1;transform:none;transition:opacity .45s var(--ease) var(--d,0s),transform .45s var(--ease) var(--d,0s)}
+.m .knob{transform:translateY(var(--from))}
+.m.go .knob{transform:none;transition:transform .5s cubic-bezier(.22,1,.36,1) var(--d,0s)}
+.m .shackle{stroke-dasharray:100 200}
+.m.go .shackle{stroke-dasharray:var(--open) 200;transition:stroke-dasharray .26s cubic-bezier(.5,0,.2,1) var(--d,0s)}
+.m.go .lockbody{animation:cmClick .16s ease-out calc(var(--d,0s) + .06s)}
+@keyframes cmClick{40%{transform:translateY(.9px)}}
