@@ -226,8 +226,7 @@ body{
 
 
 /* ── Headline symbol: what this repository does, beside the large line.
-      catchmind = sliders (tweaks), catchmindb = an open lock (unlocks).
-      Same size and stroke as each other; the line next to it is unchanged. ── */
+      Sliders: tweaks that change how apps work. The line next to it is unchanged. ── */
 .hero{display:flex;align-items:flex-end;gap:16px;margin-top:22px}
 .hero .lede{margin-top:0}
 .sym{display:block;flex:none;color:var(--text)}
@@ -237,7 +236,6 @@ body{
 
 /* ── Entrance (index and tweaks.html): once, under a second, whatever the device's
       reduce-motion setting. Top settles first, then the rest as one block.
-      catchmindb: the lock clicks open (index: and its scrambled line resolves).
       tweaks.html: the list is [data-later] — it rises as one block when it has loaded (.go2). ── */
 .m [data-in]{opacity:0;transform:translateY(6px)}
 .m.go [data-in],.m.go .knob{will-change:transform,opacity}
