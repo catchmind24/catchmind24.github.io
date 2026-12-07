@@ -4,9 +4,8 @@
   "itemCornerRadius": 10,
   "banners": [
     {
-      "url": "https://catchmind24.github.io/assets/featured/soop-9c67bb2b.png",
+      "url": "https://catchmind24.github.io/assets/featured/catchmind-c40fec72.png",
       "title": "",
-      "package": "com.catchmind.afreecatv++",
       "hideShadow": true
     }
   ]
