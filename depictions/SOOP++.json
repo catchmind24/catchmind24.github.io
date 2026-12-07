@@ -17,7 +17,7 @@
                 },
                 {
                     "class": "DepictionMarkdownView",
-                    "markdown": "Removes every ad in SOOP — pre-rolls, mid-rolls, banners and Catch feed ads — and adds Multiview and live Preview.\n\nAlso skips the age check on 19+ streams and VOD.\n\n**Also in SOOP++**\n- **Ghost Mode** — join chat as a guest so you don't appear in the viewer list, in every stream or only the streamers you choose\n- **Live Catch-up** — a playback buffer badge in the player; tap it to jump back toward live, or let it catch up automatically\n- **Entry quality** — pick the quality streams start in\n- **Hide AdBalloon banner** — no AdBalloon banner when you join a stream\n- **Hide Time Machine slider** — no unplayable Time Machine slider on subscription-only streams\n- **SOOP++ Settings** — Features and Cleanup at the top of the app's Settings, a toggle for each, and an update check",
+                    "markdown": "Removes every ad in SOOP and adds Multiview and live Preview. Also skips the age check on 19+ streams and VOD.\n\n**Also in SOOP++**\n- **Ghost Mode** — stay off the viewer list, in every stream or only the ones you choose\n- **Live Catch-up** — a buffer badge in the player; tap it, or let it catch up on its own\n- **Entry quality** — the quality streams start in\n- **Hide AdBalloon banner**\n- **Hide Time Machine slider** — on subscription-only streams\n- **SOOP++ Settings** — a toggle for each feature at the top of the app's Settings",
                     "useSpacing": true,
                     "tintColor": "#96918C"
                 },
