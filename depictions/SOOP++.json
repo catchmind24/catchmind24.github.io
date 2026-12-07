@@ -3,7 +3,6 @@
     "class": "DepictionTabView",
     "tagline": "No ads, Multiview & more",
     "tintColor": "#96918C",
-    "headerImage": "",
     "tabs": [
         {
             "tabname": "Details",
