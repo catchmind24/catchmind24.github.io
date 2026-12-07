@@ -119,7 +119,7 @@
         },
         {
             "class": "DepictionMarkdownView",
-            "markdown": "- Added SOOP++ settings at the top of the app's Settings, with an option for each feature and an update check\n- Added Ghost Mode: join chat as a guest so you don't appear in the viewer list (all streams or selected streamers)\n- Added a playback buffer badge and Live Catch-up: tap to jump back toward live, with optional automatic catch-up and a one-time catch-up on entry\n- Added a preferred entry quality for streams\n- Added an option to hide the AdBalloon banner when you join a stream\n- Ghost Mode and catch-up notices now appear inside the player right away\n- Buffer and Ghost Mode badges now work in Multiview\n- Refreshed the startup card",
+            "markdown": "- Added SOOP++ settings at the top of the app's Settings\n- Added Ghost Mode\n- Added Live Catch-up with a playback buffer badge\n- Added entry quality\n- Added an option to hide the AdBalloon banner\n- Buffer and Ghost Mode badges now work in Multiview",
             "useSpacing": true
         },
         {
@@ -148,7 +148,7 @@
         },
         {
             "class": "DepictionMarkdownView",
-            "markdown": "- Enabled live Preview, including 19+ broadcasts\n- Enabled VOD Picture-in-Picture\n- Fixed adult verification bypass for VOD (login required)\n- Reworked ad removal: ads are now stopped at the app's own ad request instead of network/DNS blocking — lighter, with no empty ad placeholders",
+            "markdown": "- Enabled live Preview, including 19+ broadcasts\n- Enabled VOD Picture-in-Picture\n- Fixed the age check skip for VOD (sign-in required)\n- Reworked ad removal — lighter, with no empty ad spaces",
             "useSpacing": true
         },
         {
