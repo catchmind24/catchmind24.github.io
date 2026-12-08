@@ -1,14 +1,14 @@
 Package: com.catchmind.afreecatv++
-Version: 1.12.2
+Version: 1.12.3
 Architecture: iphoneos-arm
 Maintainer: catchmind
-Installed-Size: 948
+Installed-Size: 964
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.afreecatv++_1.12.2_iphoneos-arm.deb
-Size: 213870
-MD5sum: 89bf6575dbd1b58e76768460580b77f6
-SHA1: 318c4997a6c6bf806819374b1bcaf23d12d2b0d2
-SHA256: 5fd09a76761d0bf59ab79141455fdbc18cb1232dc162c3aa4e41121268bbbac8
+Filename: debs/com.catchmind.afreecatv++_1.12.3_iphoneos-arm.deb
+Size: 214788
+MD5sum: 5b31c8fb854ecc59128214f638ef9271
+SHA1: 733265395d9cf5d3f3992e4d55a63bc8c5643ffc
+SHA256: 72b8651f8a1289769f3356543dfb132a6b50784a863674b9d324b1c3af33c869
 Section: Tweaks
 Description: No ads, Multiview & more
 Author: catchmind
@@ -18,16 +18,16 @@ Name: SOOP++
 Sileodepiction: https://catchmind24.github.io/depictions/SOOP++.json
 
 Package: com.catchmind.afreecatv++
-Version: 1.12.2
+Version: 1.12.3
 Architecture: iphoneos-arm64
 Maintainer: catchmind
-Installed-Size: 948
+Installed-Size: 964
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.afreecatv++_1.12.2_iphoneos-arm64.deb
-Size: 212270
-MD5sum: 42c01f495e40aea9e8aad3b19bb2ed82
-SHA1: b6252006fcf3752c097af693ad3da51b837e1dca
-SHA256: 484cdba2ddbf093476f9933ed6ff17b7b57a62bf32605d64bf60a6ecd6ba4069
+Filename: debs/com.catchmind.afreecatv++_1.12.3_iphoneos-arm64.deb
+Size: 214544
+MD5sum: ae0b46eff5208e31f151f91a8a40ca52
+SHA1: 1b68e708ee86b17efe3241b6c64e783e24b9ed84
+SHA256: e38e59ffe3f884bd1b85d73be080771ca011d59a7e0e485efc8408d9e08d933d
 Section: Tweaks
 Description: No ads, Multiview & more
 Author: catchmind
@@ -37,16 +37,16 @@ Name: SOOP++
 Sileodepiction: https://catchmind24.github.io/depictions/SOOP++.json
 
 Package: com.catchmind.afreecatv++
-Version: 1.12.2
+Version: 1.12.3
 Architecture: iphoneos-arm64e
 Maintainer: catchmind
-Installed-Size: 948
+Installed-Size: 964
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.afreecatv++_1.12.2_iphoneos-arm64e.deb
-Size: 213466
-MD5sum: 0d8ee6bac80b157b7cc58f88b8b7bfa4
-SHA1: d66bcea7470cebfcbd1c0f0591fd2e4af62d1b2b
-SHA256: 6ee5fe577a104089382b2a8a6d0a9fc8c09f31d0abdc21578ec88d57babe3889
+Filename: debs/com.catchmind.afreecatv++_1.12.3_iphoneos-arm64e.deb
+Size: 215512
+MD5sum: efc5a7ce20462c6cce92ac373b0630bf
+SHA1: 9bb2f379c127e997548ff5593c997cd0d7d91263
+SHA256: 0351c9d02dbfabc97e84c96663a8e244ef341cf7e95038eac66a9f049fc76d78
 Section: Tweaks
 Description: No ads, Multiview & more
 Author: catchmind
