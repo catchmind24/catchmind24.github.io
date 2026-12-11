@@ -109,3 +109,57 @@ Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/b9/89/85b98911-47
 Name: CHZZK++
 Sileodepiction: https://catchmind24.github.io/depictions/CHZZK++.json
 
+Package: com.catchmind.kakaotalk++
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: catchmind
+Installed-Size: 1796
+Depends: mobilesubstrate, firmware (>= 18.0)
+Filename: debs/com.catchmind.kakaotalk++_1.0.0_iphoneos-arm.deb
+Size: 447544
+MD5sum: 3f9db742907700fd8be80d25bcc3fd78
+SHA1: 2ef8be2c5db36fa08facafb9402598aad9823677
+SHA256: 481976efb5064caeb121716b2312ef745fe2716aa95e3eb34876824802178b39
+Section: Tweaks
+Description: No ads, deleted messages & more
+Author: catchmind
+Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/00/7a/17007ab7-82f2-43d7-4fbe-eff39346c74a/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg
+Name: KakaoTalk++
+Sileodepiction: https://catchmind24.github.io/depictions/KakaoTalk++.json
+
+Package: com.catchmind.kakaotalk++
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: catchmind
+Installed-Size: 1796
+Depends: mobilesubstrate, firmware (>= 18.0)
+Filename: debs/com.catchmind.kakaotalk++_1.0.0_iphoneos-arm64.deb
+Size: 449192
+MD5sum: 5ecc1241c2ebc0dd4a3e75555148b6b7
+SHA1: eec1dcaf1b51b5e7f35de4d72b6f7a90e981e85c
+SHA256: 50e13d583abf402a14d37d1c0c850d235eef930852b485aa6e0f3e415867910b
+Section: Tweaks
+Description: No ads, deleted messages & more
+Author: catchmind
+Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/00/7a/17007ab7-82f2-43d7-4fbe-eff39346c74a/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg
+Name: KakaoTalk++
+Sileodepiction: https://catchmind24.github.io/depictions/KakaoTalk++.json
+
+Package: com.catchmind.kakaotalk++
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: catchmind
+Installed-Size: 1796
+Depends: mobilesubstrate, firmware (>= 18.0)
+Filename: debs/com.catchmind.kakaotalk++_1.0.0_iphoneos-arm64e.deb
+Size: 449562
+MD5sum: fe64ee0592b2e6a7306f88b0b05f7cb2
+SHA1: 55c59cf71da202c9ea5590372a19edda882c4cd2
+SHA256: 046de4e5abd6d77b824409d20da0d800c48e38452475b929fe44072e14490370
+Section: Tweaks
+Description: No ads, deleted messages & more
+Author: catchmind
+Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/00/7a/17007ab7-82f2-43d7-4fbe-eff39346c74a/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg
+Name: KakaoTalk++
+Sileodepiction: https://catchmind24.github.io/depictions/KakaoTalk++.json
+
