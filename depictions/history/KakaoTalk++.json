@@ -1,0 +1,39 @@
+{
+    "minVersion": "0.4",
+    "class": "DepictionStackView",
+    "tintColor": "#96918C",
+    "title": "KakaoTalk++",
+    "views": [
+        {
+            "class": "DepictionHeaderView",
+            "title": "All Versions",
+            "useBottomMargin": true
+        },
+        {
+            "class": "DepictionStackView",
+            "orientation": "landscape",
+            "views": [
+                {
+                    "class": "DepictionLabelView",
+                    "text": "1.0.0",
+                    "alignment": 0,
+                    "textColor": "#96918C",
+                    "fontWeight": "semibold",
+                    "useBottomMargin": false
+                },
+                {
+                    "class": "DepictionLabelView",
+                    "text": "Dec 11, 2026",
+                    "alignment": 2,
+                    "textColor": "#8E8E93",
+                    "useBottomMargin": false
+                }
+            ]
+        },
+        {
+            "class": "DepictionMarkdownView",
+            "markdown": "- Initial release",
+            "useSpacing": true
+        }
+    ]
+}

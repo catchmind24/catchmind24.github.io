@@ -1,0 +1,108 @@
+{
+    "minVersion": "0.4",
+    "class": "DepictionTabView",
+    "tagline": "No ads, deleted messages & more",
+    "tintColor": "#96918C",
+    "tabs": [
+        {
+            "tabname": "Details",
+            "class": "DepictionStackView",
+            "tintColor": "#96918C",
+            "views": [
+                {
+                    "class": "DepictionHeaderView",
+                    "title": "Description",
+                    "useBoldText": true
+                },
+                {
+                    "class": "DepictionMarkdownView",
+                    "markdown": "Removes ads across KakaoTalk and shows deleted messages and edit history. Made for sideloading, no jailbreak needed.\n\n**Also in KakaoTalk++**\n- **Open without reading** — always, or once from a long-press in the chat list\n- **Hide typing**\n- **Who read** — tap the unread count\n- **Full unread counts** — real numbers instead of 300+ or 999+, on the app icon too\n- **Chat folders** — Chats and Open Chat folders in the Chats tab\n- **Tidy tabs** — keep only the tabs you use\n- **Photo metadata** — location removed from original-quality photos\n- **Block tracking** — usage analytics and crash reports\n- **Tap guards** — confirm calls and likes, no double-tap like on Shorts\n- **Downloads** — profile photos and videos, Shorts\n- **KakaoTalk++ Settings** — a toggle for each feature",
+                    "useSpacing": true,
+                    "tintColor": "#96918C"
+                },
+                {
+                    "class": "DepictionSeparatorView"
+                },
+                {
+                    "class": "DepictionHeaderView",
+                    "title": "Install",
+                    "useBoldText": true
+                },
+                {
+                    "class": "DepictionMarkdownView",
+                    "markdown": "1. Back up your chats in KakaoTalk's Settings › Chats, then delete the App Store version. The IPA can't install over it.\n2. Install the KakaoTalk++ IPA from IPAs with your signing app, log in and restore the backup.\n3. To update, install the new IPA over it with the same certificate. Chats and login stay.\n\nWith a free Apple ID, re-sign the app every 7 days.",
+                    "useSpacing": true,
+                    "tintColor": "#96918C"
+                },
+                {
+                    "class": "DepictionSeparatorView"
+                },
+                {
+                    "class": "DepictionHeaderView",
+                    "title": "Information",
+                    "useBoldText": true
+                },
+                {
+                    "class": "DepictionTableTextView",
+                    "title": "Developer",
+                    "text": "catchmind"
+                },
+                {
+                    "class": "DepictionTableTextView",
+                    "title": "Compatibility",
+                    "text": "iOS 18.0 or later"
+                },
+                {
+                    "class": "DepictionSeparatorView"
+                },
+                {
+                    "class": "DepictionTableButtonView",
+                    "title": "Updates",
+                    "action": "https://t.me/catchmind24",
+                    "openExternal": true,
+                    "tintColor": "#96918C"
+                },
+                {
+                    "class": "DepictionTableButtonView",
+                    "title": "IPAs",
+                    "action": "https://t.me/+HGl3y7g8p75kNzFh",
+                    "openExternal": true,
+                    "tintColor": "#96918C"
+                }
+            ]
+        },
+        {
+            "class": "DepictionStackView",
+            "tabname": "Changelog",
+            "tintColor": "#96918C",
+            "views": [
+                {
+                    "class": "DepictionStackView",
+                    "orientation": "landscape",
+                    "views": [
+                        {
+                            "class": "DepictionLabelView",
+                            "text": "1.0.0",
+                            "alignment": 0,
+                            "textColor": "#96918C",
+                            "fontWeight": "semibold",
+                            "useBottomMargin": false
+                        },
+                        {
+                            "class": "DepictionLabelView",
+                            "text": "Dec 11, 2026",
+                            "alignment": 2,
+                            "textColor": "#8E8E93",
+                            "useBottomMargin": false
+                        }
+                    ]
+                },
+                {
+                    "class": "DepictionMarkdownView",
+                    "markdown": "- Initial release",
+                    "useSpacing": true
+                }
+            ]
+        }
+    ]
+}
