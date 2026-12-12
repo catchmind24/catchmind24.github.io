@@ -153,8 +153,8 @@
         .tw[open] .tw-panel{animation:unfold .3s var(--ease)}
         @keyframes unfold{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
 
-        .tw-panel p+p,.tw-panel p+ul,.tw-panel ul+p{margin-top:8px}
-        .tw-panel ul{padding-left:1.1em}
+        .tw-panel p+p,.tw-panel p+ul,.tw-panel ul+p,.tw-panel p+ol,.tw-panel ol+p{margin-top:8px}
+        .tw-panel ul,.tw-panel ol{padding-left:1.1em}
         .tw-panel li+li{margin-top:3px}
         .tw-panel li::marker{color:var(--accent-quiet)}
         .tw-panel strong{color:var(--text);font-weight:500}
@@ -293,13 +293,17 @@
             .replace(/`([^`]+)`/g, '<code>$1</code>');
 
         function markdown(src){
-            let html = '', para = [], list = [];
+            let html = '', para = [], list = [], tag = 'ul';
             const flushP = () => { if(para.length){ html += '<p>' + para.join('') + '</p>'; para = [] } };
-            const flushL = () => { if(list.length){ html += '<ul>' + list.map(i => '<li>' + i + '</li>').join('') + '</ul>'; list = [] } };
+            const flushL = () => { if(list.length){ html += '<' + tag + '>' + list.map(i => '<li>' + i + '</li>').join('') + '</' + tag + '>'; list = [] } };
             String(src || '').replace(/\r/g, '').split('\n').forEach(line => {
                 if(!line.trim()){ flushP(); flushL(); return }
-                const m = line.match(/^\s*[-*]\s+(.*)$/);
-                if(m){ flushP(); list.push(inline(m[1].trim())); return }
+                const m = line.match(/^\s*([-*]|\d+\.)\s+(.*)$/);
+                if(m){
+                    const t = m[1].length > 1 || /\d/.test(m[1]) ? 'ol' : 'ul';
+                    if(list.length && t !== tag) flushL();
+                    flushP(); tag = t; list.push(inline(m[2].trim())); return
+                }
                 flushL();
                 const brk = / {2,}$/.test(line);
                 para.push(inline(line.trim()) + (brk ? '<br>' : ' '));
@@ -397,6 +401,25 @@
                 const dl = el('dl', 'tw-info');
                 own.forEach(v => dl.append(el('dt', null, v.title), el('dd', null, v.text)));
                 panel.append(dl);
+            }
+
+            // the depiction's "Install" section (sideload-only tweaks), with its IPAs button as a link
+            const v0 = views(p.dep, 0);
+            const ih = v0.findIndex(v => v.class === 'DepictionHeaderView' && v.title === 'Install');
+            const steps = ih >= 0 && v0.slice(ih + 1).find(v => v.class === 'DepictionMarkdownView');
+            if(steps){
+                const box = el('div', 'tw-new');
+                box.append(el('p', 'tw-new-h', 'Install'));
+                const body = el('div');
+                body.innerHTML = markdown(steps.markdown);
+                box.append(body);
+                const ipas = v0.find(v => v.class === 'DepictionTableButtonView' && v.title === 'IPAs' && /^https:/.test(v.action || ''));
+                if(ipas){
+                    const a = el('a', 'tw-open', 'Get the IPA');
+                    a.href = ipas.action; a.target = '_blank'; a.rel = 'noopener noreferrer';
+                    box.append(a);
+                }
+                panel.append(box);
             }
 
             // newest changelog entry: a row [version | date] (or, in older depictions, a bare version label)
