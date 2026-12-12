@@ -30,7 +30,7 @@
                 },
                 {
                     "class": "DepictionMarkdownView",
-                    "markdown": "1. Back up your chats in KakaoTalk's Settings › Chats, then delete the App Store version. The IPA can't install over it.\n2. Install the KakaoTalk++ IPA from IPAs with your signing app, log in and restore the backup.\n3. To update, install the new IPA over it with the same certificate. Chats and login stay.",
+                    "markdown": "1. Back up your chats in KakaoTalk's Settings › Chats, then delete the App Store version. The IPA can't install over it.\n2. Install the KakaoTalk++ IPA with your signing app, log in and restore the backup.\n3. To update, install the new IPA over it with the same certificate. Chats and login stay.",
                     "useSpacing": true,
                     "tintColor": "#96918C"
                 },
@@ -76,6 +76,35 @@
             "tabname": "Changelog",
             "tintColor": "#96918C",
             "views": [
+                {
+                    "class": "DepictionStackView",
+                    "orientation": "landscape",
+                    "views": [
+                        {
+                            "class": "DepictionLabelView",
+                            "text": "1.0.1",
+                            "alignment": 0,
+                            "textColor": "#96918C",
+                            "fontWeight": "semibold",
+                            "useBottomMargin": false
+                        },
+                        {
+                            "class": "DepictionLabelView",
+                            "text": "Dec 12, 2026",
+                            "alignment": 2,
+                            "textColor": "#8E8E93",
+                            "useBottomMargin": false
+                        }
+                    ]
+                },
+                {
+                    "class": "DepictionMarkdownView",
+                    "markdown": "- Fixed open chat rooms not loading messages\n- Choice menus now use KakaoTalk's own sheet",
+                    "useSpacing": true
+                },
+                {
+                    "class": "DepictionSeparatorView"
+                },
                 {
                     "class": "DepictionStackView",
                     "orientation": "landscape",
