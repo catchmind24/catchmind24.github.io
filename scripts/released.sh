@@ -9,8 +9,8 @@
 #  - A package's date is the newest commit touching any of its .deb files in debs/.
 #  - A .deb that is staged but not committed yet (the pre-commit hook runs before
 #    the commit exists) counts as today.
-#  - Days are UTC and nothing else is written, so the hook and CI produce the same
-#    file and CI has nothing to re-commit.
+#  - Days are Korea time (Asia/Seoul, where releases are made) and nothing else is
+#    written, so the hook and CI produce the same file and CI has nothing to re-commit.
 #
 set -euo pipefail
 
@@ -21,7 +21,7 @@ if git rev-parse --show-toplevel >/dev/null 2>&1; then
   cd "$(git rev-parse --show-toplevel)"
 fi
 
-today=$(date -u +%Y-%m-%d)
+today=$(TZ=Asia/Seoul date +%Y-%m-%d)
 
 day_of() {
   local f="$1"
@@ -30,7 +30,7 @@ day_of() {
     echo "$today"; return
   fi
   local d
-  d=$(TZ=UTC git log -1 --date=format-local:%Y-%m-%d --format=%cd -- "$f" 2>/dev/null || true)
+  d=$(TZ=Asia/Seoul git log -1 --date=format-local:%Y-%m-%d --format=%cd -- "$f" 2>/dev/null || true)
   echo "${d:-$today}"
 }
 
