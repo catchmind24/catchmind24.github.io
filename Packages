@@ -110,16 +110,16 @@ Name: CHZZK++
 Sileodepiction: https://catchmind24.github.io/depictions/CHZZK++.json
 
 Package: com.catchmind.kakaotalk++
-Version: 1.0.1
+Version: 1.0.2
 Architecture: iphoneos-arm
 Maintainer: catchmind
-Installed-Size: 1812
+Installed-Size: 1844
 Depends: mobilesubstrate, firmware (>= 18.0)
-Filename: debs/com.catchmind.kakaotalk++_1.0.1_iphoneos-arm.deb
-Size: 455230
-MD5sum: 2181a3ca78cbd9297eda66c5d68caea1
-SHA1: 21ad19338ce525081745ec0bbf2843f1144f3eea
-SHA256: 91b624e3700ac42df041a8a679a2054b28764381782cdfab0019d89fa0afaafb
+Filename: debs/com.catchmind.kakaotalk++_1.0.2_iphoneos-arm.deb
+Size: 461546
+MD5sum: 5c332e6037d235314b0eef605d1f2d69
+SHA1: 065513086e157bed32e24ba0989e04b07578d04e
+SHA256: 30b793cd80566e07f73c984463376bfc0ffa298f672b1c6b6bdf0b3216d0286f
 Section: Tweaks
 Description: No ads, deleted messages & more
 Author: catchmind
@@ -128,16 +128,16 @@ Name: KakaoTalk++
 Sileodepiction: https://catchmind24.github.io/depictions/KakaoTalk++.json
 
 Package: com.catchmind.kakaotalk++
-Version: 1.0.1
+Version: 1.0.2
 Architecture: iphoneos-arm64
 Maintainer: catchmind
-Installed-Size: 1812
+Installed-Size: 1844
 Depends: mobilesubstrate, firmware (>= 18.0)
-Filename: debs/com.catchmind.kakaotalk++_1.0.1_iphoneos-arm64.deb
-Size: 452918
-MD5sum: a2f7ebd8bd96d73318d7a1008675c304
-SHA1: c91a1fa9aef7c9332e9b22e3e52734605ce767f2
-SHA256: 8ce9534eee5e4b80459191b039984f81991e66d2caf53d844386f6d2670477dc
+Filename: debs/com.catchmind.kakaotalk++_1.0.2_iphoneos-arm64.deb
+Size: 463072
+MD5sum: 33ad405f8114b72b17107568893b952a
+SHA1: b089ff93aa861e3a19fdefeaf59f11be02b24f6a
+SHA256: 580c51151b8c5ce17e2c904c5e53b84b3604cfc561a322ec7b2aaaff3f149957
 Section: Tweaks
 Description: No ads, deleted messages & more
 Author: catchmind
@@ -146,16 +146,16 @@ Name: KakaoTalk++
 Sileodepiction: https://catchmind24.github.io/depictions/KakaoTalk++.json
 
 Package: com.catchmind.kakaotalk++
-Version: 1.0.1
+Version: 1.0.2
 Architecture: iphoneos-arm64e
 Maintainer: catchmind
-Installed-Size: 1812
+Installed-Size: 1844
 Depends: mobilesubstrate, firmware (>= 18.0)
-Filename: debs/com.catchmind.kakaotalk++_1.0.1_iphoneos-arm64e.deb
-Size: 452358
-MD5sum: e906b53dc29581bfdadee1cbee71deff
-SHA1: 566ced08039c975484bea116ea3185255921b7d1
-SHA256: 22f31d4219caf80a57cca64e73941b2a1611624edd998cb7fe94a0008887a0eb
+Filename: debs/com.catchmind.kakaotalk++_1.0.2_iphoneos-arm64e.deb
+Size: 460988
+MD5sum: b830c17ee55f766bae01183c16d4a4e0
+SHA1: e005d1779bcc6ccdb71cba553b4b02012adc3d37
+SHA256: 6efcff53f1cd7f26a25b8257f10a94bee174373b8870e7a929d5f6a2d4256962
 Section: Tweaks
 Description: No ads, deleted messages & more
 Author: catchmind
