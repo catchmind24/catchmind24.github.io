@@ -99,7 +99,7 @@
                 },
                 {
                     "class": "DepictionMarkdownView",
-                    "markdown": "- Fixed open chat rooms not loading messages\n- Choice menus now use KakaoTalk's own sheet",
+                    "markdown": "- Fixed open chat rooms not loading messages",
                     "useSpacing": true
                 },
                 {
