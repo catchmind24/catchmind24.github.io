@@ -16,7 +16,7 @@
                 },
                 {
                     "class": "DepictionMarkdownView",
-                    "markdown": "Removes ads across KakaoTalk and shows deleted messages and edit history. Made for sideloading, no jailbreak needed.\n\n**Also in KakaoTalk++**\n- **Open without reading** — always, or once from a long-press in the chat list\n- **Hide typing**\n- **Who read** — tap the unread count\n- **Full unread counts** — real numbers instead of 300+ or 999+, on the app icon too\n- **Chat folders** — Chats and Open Chat folders in the Chats tab\n- **Tidy tabs** — keep only the tabs you use, with no forced jump to the Feed tab\n- **Photo metadata** — location removed from original-quality photos\n- **Block tracking** — usage analytics and crash reports\n- **Tap guards** — confirm calls and likes, no double-tap like on Shorts\n- **Downloads** — profile photos and videos, Shorts\n- **KakaoTalk++ Settings** — a toggle for each feature",
+                    "markdown": "Removes ads across KakaoTalk and shows deleted messages and edit history. Made for sideloading, no jailbreak needed. Features start off; turn on what you want in Settings › KakaoTalk++.\n\n**Also in KakaoTalk++**\n- **Open without reading** — always, or once from a long-press in the chat list\n- **Hide typing**\n- **Who read** — tap the unread count\n- **Full unread counts** — real numbers instead of 300+ or 999+, on the app icon too\n- **Chat folders** — Chats and Open Chat folders in the Chats tab\n- **Tidy tabs** — keep only the tabs you use, with no forced jump to the Feed tab\n- **Photo metadata** — location removed from original-quality photos\n- **Block tracking** — usage analytics and crash reports\n- **Tap guards** — confirm calls and likes, no double-tap like on Shorts\n- **Downloads** — profile photos and videos, Shorts\n- **KakaoTalk++ Settings** — a toggle for each feature",
                     "useSpacing": true,
                     "tintColor": "#96918C"
                 },
@@ -82,6 +82,35 @@
                     "views": [
                         {
                             "class": "DepictionLabelView",
+                            "text": "1.0.4",
+                            "alignment": 0,
+                            "textColor": "#96918C",
+                            "fontWeight": "semibold",
+                            "useBottomMargin": false
+                        },
+                        {
+                            "class": "DepictionLabelView",
+                            "text": "Dec 16, 2026",
+                            "alignment": 2,
+                            "textColor": "#8E8E93",
+                            "useBottomMargin": false
+                        }
+                    ]
+                },
+                {
+                    "class": "DepictionMarkdownView",
+                    "markdown": "- Supports KakaoTalk 26.11.0\n- Features now start off; turn them on in Settings › KakaoTalk++ (existing settings are kept)\n- Manage tabs follows KakaoTalk's own tabs and More chips, including event chips",
+                    "useSpacing": true
+                },
+                {
+                    "class": "DepictionSeparatorView"
+                },
+                {
+                    "class": "DepictionStackView",
+                    "orientation": "landscape",
+                    "views": [
+                        {
+                            "class": "DepictionLabelView",
                             "text": "1.0.3",
                             "alignment": 0,
                             "textColor": "#96918C",
@@ -135,37 +164,8 @@
                     "class": "DepictionSeparatorView"
                 },
                 {
-                    "class": "DepictionStackView",
-                    "orientation": "landscape",
-                    "views": [
-                        {
-                            "class": "DepictionLabelView",
-                            "text": "1.0.1",
-                            "alignment": 0,
-                            "textColor": "#96918C",
-                            "fontWeight": "semibold",
-                            "useBottomMargin": false
-                        },
-                        {
-                            "class": "DepictionLabelView",
-                            "text": "Dec 12, 2026",
-                            "alignment": 2,
-                            "textColor": "#8E8E93",
-                            "useBottomMargin": false
-                        }
-                    ]
-                },
-                {
-                    "class": "DepictionMarkdownView",
-                    "markdown": "- Fixed open chat rooms not loading messages",
-                    "useSpacing": true
-                },
-                {
-                    "class": "DepictionSeparatorView"
-                },
-                {
                     "class": "DepictionTableButtonView",
-                    "title": "All Versions (4)",
+                    "title": "All Versions (5)",
                     "action": "depiction-https://catchmind24.github.io/depictions/history/KakaoTalk++.json",
                     "tintColor": "#96918C"
                 }
