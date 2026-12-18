@@ -1,14 +1,14 @@
 Package: com.catchmind.afreecatv++
-Version: 1.12.5
+Version: 1.12.6
 Architecture: iphoneos-arm
 Maintainer: catchmind
-Installed-Size: 964
+Installed-Size: 1000
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.afreecatv++_1.12.5_iphoneos-arm.deb
-Size: 221358
-MD5sum: c43933c41904f0fe15d62935cbd25730
-SHA1: 5dbe8db9af607c581bc44dd32de670e5cc5e6f8a
-SHA256: 86b3467255006b9aa206b91fe4099205b4d1ffdaba47a17581076fe3a409c4ae
+Filename: debs/com.catchmind.afreecatv++_1.12.6_iphoneos-arm.deb
+Size: 226330
+MD5sum: 469c1eb51bb5f9d88db9dae07dc01f1c
+SHA1: fa1d83caa4a689f279f318e524ff30ff59a9f090
+SHA256: 86f3a7e33507555e47096e038e5b3c1c1986a525ff9ff6a0766fc5c6438996bd
 Section: Tweaks
 Description: No ads, Multiview & more
 Author: catchmind
@@ -18,16 +18,16 @@ Name: SOOP++
 Sileodepiction: https://catchmind24.github.io/depictions/SOOP++.json
 
 Package: com.catchmind.afreecatv++
-Version: 1.12.5
+Version: 1.12.6
 Architecture: iphoneos-arm64
 Maintainer: catchmind
-Installed-Size: 964
+Installed-Size: 1000
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.afreecatv++_1.12.5_iphoneos-arm64.deb
-Size: 220826
-MD5sum: 2d2e6c9c7f9613875103cfbaab844bf3
-SHA1: 29181f730bac12f2f9db599c4bda82cbb8ee8ff4
-SHA256: 421209f84be2ff76058d99151332fbd8ba2ce47cd85e4daf1c5bc5b8df8ae658
+Filename: debs/com.catchmind.afreecatv++_1.12.6_iphoneos-arm64.deb
+Size: 226546
+MD5sum: cefa3fb788ac7d398fa504caebd238d3
+SHA1: 53393f8c78d25b43da9e7f795aa830424f4850b1
+SHA256: 1ead44ae3c092c4ed28f6712ddb8753a60395dc42a706f7e9a241fc1e6ab7941
 Section: Tweaks
 Description: No ads, Multiview & more
 Author: catchmind
@@ -37,16 +37,16 @@ Name: SOOP++
 Sileodepiction: https://catchmind24.github.io/depictions/SOOP++.json
 
 Package: com.catchmind.afreecatv++
-Version: 1.12.5
+Version: 1.12.6
 Architecture: iphoneos-arm64e
 Maintainer: catchmind
-Installed-Size: 964
+Installed-Size: 1000
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.afreecatv++_1.12.5_iphoneos-arm64e.deb
-Size: 221112
-MD5sum: 768286cf80d7a134cc1e0dbb95d1f75c
-SHA1: bf1b9132ed63928ece75dcc0c36837ff0b374594
-SHA256: c2519cbd494c9089a7a70603568ce3caeff5b5fd261a6af9ae799fb716297a67
+Filename: debs/com.catchmind.afreecatv++_1.12.6_iphoneos-arm64e.deb
+Size: 226136
+MD5sum: 989c4309c4b05f76e8108e51db947b12
+SHA1: fb60d3a3850894259f0cb2889fc8c9d94207a18d
+SHA256: f9652b3f82769f8d584827753d797d705612dbb853b5fec8cb09e2acaf91bf2b
 Section: Tweaks
 Description: No ads, Multiview & more
 Author: catchmind
@@ -56,70 +56,70 @@ Name: SOOP++
 Sileodepiction: https://catchmind24.github.io/depictions/SOOP++.json
 
 Package: com.catchmind.chzzk++
-Version: 1.0.6
+Version: 1.0.7
 Architecture: iphoneos-arm
 Maintainer: catchmind
-Installed-Size: 320
+Installed-Size: 456
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.chzzk++_1.0.6_iphoneos-arm.deb
-Size: 54452
-MD5sum: 8a8c7c8f18908dae48bf1e7cfb02c72a
-SHA1: 4716867d32f0f03c7b18f047eae2ab0b7420c7b3
-SHA256: 77274afc2c711307640ea96d9b4bbde67bf6c71641a2d283422a277f05e2cb65
+Filename: debs/com.catchmind.chzzk++_1.0.7_iphoneos-arm.deb
+Size: 90898
+MD5sum: d34eb9ff7c218ff1170b21fe4649bf10
+SHA1: 1a17de2a0360bf869289cfc5b45bf5f73eef9b43
+SHA256: 96f93cfc5a575c82d8b6f00612d236b257cfa5dcb676d71ddce562aff9b687f2
 Section: Tweaks
-Description: Remove ads from CHZZK
+Description: Ads removed
 Author: catchmind
 Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/b9/89/85b98911-4708-82d8-3dcf-5464a420239b/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg
 Name: CHZZK++
 Sileodepiction: https://catchmind24.github.io/depictions/CHZZK++.json
 
 Package: com.catchmind.chzzk++
-Version: 1.0.6
+Version: 1.0.7
 Architecture: iphoneos-arm64
 Maintainer: catchmind
-Installed-Size: 320
+Installed-Size: 456
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.chzzk++_1.0.6_iphoneos-arm64.deb
-Size: 54472
-MD5sum: e5b0748d4b967ad8aa46ac6556e9c96f
-SHA1: 1bde89ab3ae4a66bf921ed11a527f3ac8f7b9ec4
-SHA256: d0bf3221c71b636bcfcab1a61de2cd9f574be8ef76ca2ad0d73e5da8967f4f42
+Filename: debs/com.catchmind.chzzk++_1.0.7_iphoneos-arm64.deb
+Size: 90922
+MD5sum: 1f7e978fa55f56ade2c51c28cdf41448
+SHA1: 52e9ecb420ae3623d7b11e5ef238cc1908016588
+SHA256: 937f758da722507ffbdebd929c2c35bd5d08766a466f2b5d22df4690ce344d30
 Section: Tweaks
-Description: Remove ads from CHZZK
+Description: Ads removed
 Author: catchmind
 Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/b9/89/85b98911-4708-82d8-3dcf-5464a420239b/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg
 Name: CHZZK++
 Sileodepiction: https://catchmind24.github.io/depictions/CHZZK++.json
 
 Package: com.catchmind.chzzk++
-Version: 1.0.6
+Version: 1.0.7
 Architecture: iphoneos-arm64e
 Maintainer: catchmind
-Installed-Size: 320
+Installed-Size: 456
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.chzzk++_1.0.6_iphoneos-arm64e.deb
-Size: 54178
-MD5sum: 81c88b9b7c0bd831357be14a597e6bd8
-SHA1: 62509bcf876e8100b103522708f55d0450670829
-SHA256: 6e7c7e341e041a93397953c615ef5a38a8b03cf0f9aee501483aca766b081590
+Filename: debs/com.catchmind.chzzk++_1.0.7_iphoneos-arm64e.deb
+Size: 90778
+MD5sum: a86f41e477e843367fa41081ff32997d
+SHA1: 7cd002cfb1d32d6e3b7e91de7b78f9243a257120
+SHA256: 7071127653dbdcb10634572473c63ec2c496b2fd018b02b91ba0552e685d8e1f
 Section: Tweaks
-Description: Remove ads from CHZZK
+Description: Ads removed
 Author: catchmind
 Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/b9/89/85b98911-4708-82d8-3dcf-5464a420239b/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg
 Name: CHZZK++
 Sileodepiction: https://catchmind24.github.io/depictions/CHZZK++.json
 
 Package: com.catchmind.kakaotalk++
-Version: 1.0.4
+Version: 1.0.5
 Architecture: iphoneos-arm
 Maintainer: catchmind
-Installed-Size: 1908
+Installed-Size: 1924
 Depends: mobilesubstrate, firmware (>= 18.0)
-Filename: debs/com.catchmind.kakaotalk++_1.0.4_iphoneos-arm.deb
-Size: 481568
-MD5sum: 30e66705501aa882f04b271c9441d45c
-SHA1: b386e87383093ca1dfa6fa2926e33c362709304b
-SHA256: 105d29cdc68c9e6feb903b3f8642b233e11ddb71bd0227a72d2c0d57eb51d4ba
+Filename: debs/com.catchmind.kakaotalk++_1.0.5_iphoneos-arm.deb
+Size: 482174
+MD5sum: 7c76d7628d71abebd95bf5089256594a
+SHA1: 103a437d835ec60a9a4a15f9559cf28981feba43
+SHA256: 3709b6a45072b3be0643ccfb021a28db5b4f66807e900bbf15bd3f218b768e96
 Section: Tweaks
 Description: No ads, deleted messages & more
 Author: catchmind
@@ -128,16 +128,16 @@ Name: KakaoTalk++
 Sileodepiction: https://catchmind24.github.io/depictions/KakaoTalk++.json
 
 Package: com.catchmind.kakaotalk++
-Version: 1.0.4
+Version: 1.0.5
 Architecture: iphoneos-arm64
 Maintainer: catchmind
-Installed-Size: 1908
+Installed-Size: 1924
 Depends: mobilesubstrate, firmware (>= 18.0)
-Filename: debs/com.catchmind.kakaotalk++_1.0.4_iphoneos-arm64.deb
-Size: 480812
-MD5sum: 9d32de4136f50ce11dd02b0b2c54d61d
-SHA1: 2ddec74e41da2a4ecded4c75d51ba1f5f3fdab68
-SHA256: 905dc5df7d426c7492d59a76d06457d48bcb39ef129e6694d13152ab881bc649
+Filename: debs/com.catchmind.kakaotalk++_1.0.5_iphoneos-arm64.deb
+Size: 481354
+MD5sum: f9b6868f6d2bebbf408d9fc04ec3b4fa
+SHA1: e177ee1d5866e8b67f9fc62d0e6bbbbdd692c677
+SHA256: daf47d209249791698bc97618a88ad2a3b8a16caece28739eb5f01060c84d589
 Section: Tweaks
 Description: No ads, deleted messages & more
 Author: catchmind
@@ -146,16 +146,16 @@ Name: KakaoTalk++
 Sileodepiction: https://catchmind24.github.io/depictions/KakaoTalk++.json
 
 Package: com.catchmind.kakaotalk++
-Version: 1.0.4
+Version: 1.0.5
 Architecture: iphoneos-arm64e
 Maintainer: catchmind
-Installed-Size: 1908
+Installed-Size: 1924
 Depends: mobilesubstrate, firmware (>= 18.0)
-Filename: debs/com.catchmind.kakaotalk++_1.0.4_iphoneos-arm64e.deb
-Size: 480326
-MD5sum: 93697e4ce106cbd9f0248568877299b4
-SHA1: c3bd75d61bc9269d3d262ca2d71386d45e34f268
-SHA256: 6f7812ab6e9594a22e078dd9d798c6b10d0ff9a3a20a160ea3149ee4e1e0d2a8
+Filename: debs/com.catchmind.kakaotalk++_1.0.5_iphoneos-arm64e.deb
+Size: 484048
+MD5sum: be031c329a78d77e8ac968a2ba840fb7
+SHA1: 7569bc94965df1e452270a5c12f531227f347ee3
+SHA256: e0b4d31b9bdc95a547266c510f8d2e0bc095d1eedd210583a22fff72d966ec4e
 Section: Tweaks
 Description: No ads, deleted messages & more
 Author: catchmind

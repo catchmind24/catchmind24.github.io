@@ -82,6 +82,35 @@
                     "views": [
                         {
                             "class": "DepictionLabelView",
+                            "text": "1.0.5",
+                            "alignment": 0,
+                            "textColor": "#96918C",
+                            "fontWeight": "semibold",
+                            "useBottomMargin": false
+                        },
+                        {
+                            "class": "DepictionLabelView",
+                            "text": "Dec 19, 2026",
+                            "alignment": 2,
+                            "textColor": "#8E8E93",
+                            "useBottomMargin": false
+                        }
+                    ]
+                },
+                {
+                    "class": "DepictionMarkdownView",
+                    "markdown": "- Improved stability",
+                    "useSpacing": true
+                },
+                {
+                    "class": "DepictionSeparatorView"
+                },
+                {
+                    "class": "DepictionStackView",
+                    "orientation": "landscape",
+                    "views": [
+                        {
+                            "class": "DepictionLabelView",
                             "text": "1.0.4",
                             "alignment": 0,
                             "textColor": "#96918C",
@@ -135,37 +164,8 @@
                     "class": "DepictionSeparatorView"
                 },
                 {
-                    "class": "DepictionStackView",
-                    "orientation": "landscape",
-                    "views": [
-                        {
-                            "class": "DepictionLabelView",
-                            "text": "1.0.2",
-                            "alignment": 0,
-                            "textColor": "#96918C",
-                            "fontWeight": "semibold",
-                            "useBottomMargin": false
-                        },
-                        {
-                            "class": "DepictionLabelView",
-                            "text": "Dec 13, 2026",
-                            "alignment": 2,
-                            "textColor": "#8E8E93",
-                            "useBottomMargin": false
-                        }
-                    ]
-                },
-                {
-                    "class": "DepictionMarkdownView",
-                    "markdown": "- Fixed unread counts stopping at 99\n- Fixed deleted photos in open chats not opening\n- Faster Read by list in large chats\n- Fixed a rare crash in group chats",
-                    "useSpacing": true
-                },
-                {
-                    "class": "DepictionSeparatorView"
-                },
-                {
                     "class": "DepictionTableButtonView",
-                    "title": "All Versions (5)",
+                    "title": "All Versions (6)",
                     "action": "depiction-https://catchmind24.github.io/depictions/history/KakaoTalk++.json",
                     "tintColor": "#96918C"
                 }
