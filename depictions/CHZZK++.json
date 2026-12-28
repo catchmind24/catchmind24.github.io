@@ -75,6 +75,35 @@
                     "views": [
                         {
                             "class": "DepictionLabelView",
+                            "text": "1.0.8",
+                            "alignment": 0,
+                            "textColor": "#96918C",
+                            "fontWeight": "semibold",
+                            "useBottomMargin": false
+                        },
+                        {
+                            "class": "DepictionLabelView",
+                            "text": "Dec 29, 2026",
+                            "alignment": 2,
+                            "textColor": "#8E8E93",
+                            "useBottomMargin": false
+                        }
+                    ]
+                },
+                {
+                    "class": "DepictionMarkdownView",
+                    "markdown": "- Improved stability",
+                    "useSpacing": true
+                },
+                {
+                    "class": "DepictionSeparatorView"
+                },
+                {
+                    "class": "DepictionStackView",
+                    "orientation": "landscape",
+                    "views": [
+                        {
+                            "class": "DepictionLabelView",
                             "text": "1.0.7",
                             "alignment": 0,
                             "textColor": "#96918C",
@@ -128,37 +157,8 @@
                     "class": "DepictionSeparatorView"
                 },
                 {
-                    "class": "DepictionStackView",
-                    "orientation": "landscape",
-                    "views": [
-                        {
-                            "class": "DepictionLabelView",
-                            "text": "1.0.5",
-                            "alignment": 0,
-                            "textColor": "#96918C",
-                            "fontWeight": "semibold",
-                            "useBottomMargin": false
-                        },
-                        {
-                            "class": "DepictionLabelView",
-                            "text": "Nov 29, 2026",
-                            "alignment": 2,
-                            "textColor": "#8E8E93",
-                            "useBottomMargin": false
-                        }
-                    ]
-                },
-                {
-                    "class": "DepictionMarkdownView",
-                    "markdown": "- New startup badge with an expandable card",
-                    "useSpacing": true
-                },
-                {
-                    "class": "DepictionSeparatorView"
-                },
-                {
                     "class": "DepictionTableButtonView",
-                    "title": "All Versions (8)",
+                    "title": "All Versions (9)",
                     "action": "depiction-https://catchmind24.github.io/depictions/history/CHZZK++.json",
                     "tintColor": "#96918C"
                 }
