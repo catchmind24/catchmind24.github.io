@@ -32,7 +32,7 @@
         },
         {
             "class": "DepictionMarkdownView",
-            "markdown": "- Internal improvements",
+            "markdown": "- Improved stability",
             "useSpacing": true
         },
         {
