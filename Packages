@@ -170,10 +170,10 @@ Maintainer: catchmind
 Installed-Size: 2328
 Depends: mobilesubstrate, firmware (>= 16.0)
 Filename: debs/com.catchmind.youtube++_1.0.0_iphoneos-arm.deb
-Size: 581230
-MD5sum: 913e2f2e9c41b74605dce30cf8976549
-SHA1: e396bc7efe2e6bf85c375c49506f5a3001cfd962
-SHA256: fa1b6787add85e8ae97501d288d239f5414a91dfb79ccac8a201bcfaf263fb9b
+Size: 581468
+MD5sum: b5d35fcd28a3958da4d40cc56c5e01d9
+SHA1: 9c9f664c15e36e3854d9561ed65df03083c65339
+SHA256: 9da7ee381bc1dcba80dbb3eb88225ec834c4b06baf61fc5ce2728f1ad57833fd
 Section: Tweaks
 Description: No ads, background play & more
 Author: catchmind
@@ -188,10 +188,10 @@ Maintainer: catchmind
 Installed-Size: 2328
 Depends: mobilesubstrate, firmware (>= 16.0)
 Filename: debs/com.catchmind.youtube++_1.0.0_iphoneos-arm64.deb
-Size: 581792
-MD5sum: 1923a50211b9fb2bc002b0cc0662ceb4
-SHA1: dc467ebe33e73398b0502fed91dd7cf24914f6c3
-SHA256: fd8b27f86638307240075765b7a39a284c128e780b95dad05d30a6b9ff9d2c34
+Size: 581750
+MD5sum: a6d64cc5b69a49bf69082a77f7098df3
+SHA1: 795438646aa5a7888fd321969362382f25363aff
+SHA256: 3f4728c465d6adf1cad6db5f91c8caa5356646f09cbd56d415f0fe2f8fa29886
 Section: Tweaks
 Description: No ads, background play & more
 Author: catchmind
@@ -206,10 +206,10 @@ Maintainer: catchmind
 Installed-Size: 2328
 Depends: mobilesubstrate, firmware (>= 16.0)
 Filename: debs/com.catchmind.youtube++_1.0.0_iphoneos-arm64e.deb
-Size: 581016
-MD5sum: d8dd3d9dc4a5a6c0f15cec2027f76eb8
-SHA1: ebfe421eeac3b28451f851528bc2afb07bbc9f39
-SHA256: 5d02e74ec596f275e94379b9ae1e10d367601501976784f749bc08cf8ae9c240
+Size: 580182
+MD5sum: 295e76fdf77cf3dd2773cd0a5562b561
+SHA1: 35ff17be3c5ae95a20c46721132836ca4c977681
+SHA256: e08fb9c3741e84c311d01dbdac8f24834e8994bd06a1c004a6fb9e633c1cc921
 Section: Tweaks
 Description: No ads, background play & more
 Author: catchmind
