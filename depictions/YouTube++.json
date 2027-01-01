@@ -30,7 +30,7 @@
                 },
                 {
                     "class": "DepictionMarkdownView",
-                    "markdown": "1. Delete the App Store version of YouTube. The IPA can't install over it.\n2. Install the YouTube++ IPA with your signing app and sign in.\n3. To update, install the new IPA over it with the same certificate. Your sign-in and settings stay.",
+                    "markdown": "1. Delete the App Store version of YouTube. The IPA can't install over it.\n2. Sideload the YouTube++ IPA and sign in.\n3. To update, install the new IPA over it with the same certificate. Your sign-in and settings stay.",
                     "useSpacing": true,
                     "tintColor": "#96918C"
                 },
