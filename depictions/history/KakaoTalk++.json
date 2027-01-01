@@ -15,6 +15,35 @@
             "views": [
                 {
                     "class": "DepictionLabelView",
+                    "text": "1.0.10",
+                    "alignment": 0,
+                    "textColor": "#96918C",
+                    "fontWeight": "semibold",
+                    "useBottomMargin": false
+                },
+                {
+                    "class": "DepictionLabelView",
+                    "text": "Jan 1, 2027",
+                    "alignment": 2,
+                    "textColor": "#8E8E93",
+                    "useBottomMargin": false
+                }
+            ]
+        },
+        {
+            "class": "DepictionMarkdownView",
+            "markdown": "- Added Remove startup animation\n- Fixed some tab options not working\n- Fixed notifications sometimes staying after a chat is read",
+            "useSpacing": true
+        },
+        {
+            "class": "DepictionSeparatorView"
+        },
+        {
+            "class": "DepictionStackView",
+            "orientation": "landscape",
+            "views": [
+                {
+                    "class": "DepictionLabelView",
                     "text": "1.0.9",
                     "alignment": 0,
                     "textColor": "#96918C",

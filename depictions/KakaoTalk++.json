@@ -16,7 +16,7 @@
                 },
                 {
                     "class": "DepictionMarkdownView",
-                    "markdown": "Removes ads across KakaoTalk and shows deleted messages and edit history. Made for sideloading, no jailbreak needed.\n\n**Also in KakaoTalk++**\n- **Hide read receipts** — always, once from a long-press in a chat list, or when opening from a notification\n- **Hide typing**\n- **Who read** — tap the unread count\n- **Full unread counts** — real numbers instead of 300+ or 999+, on the app icon too\n- **Chat folders** — Chats and Open Chat folders in the Chats tab\n- **Tidy tabs** — keep only the tabs you use, with no forced jump to the Feed tab\n- **Photo metadata** — location removed from original-quality photos\n- **Block tracking** — usage analytics and crash reports\n- **Tap guards** — confirm calls and likes, no double-tap like on Shorts\n- **Downloads** — profile photos and videos, Shorts\n- **KakaoTalk++ Settings** — a toggle for each feature",
+                    "markdown": "Removes ads across KakaoTalk and shows deleted messages and edit history. Made for sideloading, no jailbreak needed.\n\n**Also in KakaoTalk++**\n- **Hide read receipts** — always, once from a long-press in a chat list, or when opening from a notification\n- **Hide typing**\n- **Who read** — tap the unread count\n- **Full unread counts** — real numbers instead of 300+ or 999+, on the app icon too\n- **Chat folders** — Chats and Open Chat folders in the Chats tab\n- **Tidy tabs** — keep only the tabs you use, with no forced jump to the Feed tab\n- **Remove startup animation**\n- **Photo metadata** — location removed from original-quality photos\n- **Block tracking** — usage analytics and crash reports\n- **Tap guards** — confirm calls and likes, no double-tap like on Shorts\n- **Downloads** — profile photos and videos, Shorts\n- **KakaoTalk++ Settings** — a toggle for each feature",
                     "useSpacing": true,
                     "tintColor": "#96918C"
                 },
@@ -82,6 +82,35 @@
                     "views": [
                         {
                             "class": "DepictionLabelView",
+                            "text": "1.0.10",
+                            "alignment": 0,
+                            "textColor": "#96918C",
+                            "fontWeight": "semibold",
+                            "useBottomMargin": false
+                        },
+                        {
+                            "class": "DepictionLabelView",
+                            "text": "Jan 1, 2027",
+                            "alignment": 2,
+                            "textColor": "#8E8E93",
+                            "useBottomMargin": false
+                        }
+                    ]
+                },
+                {
+                    "class": "DepictionMarkdownView",
+                    "markdown": "- Added Remove startup animation\n- Fixed some tab options not working\n- Fixed notifications sometimes staying after a chat is read",
+                    "useSpacing": true
+                },
+                {
+                    "class": "DepictionSeparatorView"
+                },
+                {
+                    "class": "DepictionStackView",
+                    "orientation": "landscape",
+                    "views": [
+                        {
+                            "class": "DepictionLabelView",
                             "text": "1.0.9",
                             "alignment": 0,
                             "textColor": "#96918C",
@@ -135,37 +164,8 @@
                     "class": "DepictionSeparatorView"
                 },
                 {
-                    "class": "DepictionStackView",
-                    "orientation": "landscape",
-                    "views": [
-                        {
-                            "class": "DepictionLabelView",
-                            "text": "1.0.7",
-                            "alignment": 0,
-                            "textColor": "#96918C",
-                            "fontWeight": "semibold",
-                            "useBottomMargin": false
-                        },
-                        {
-                            "class": "DepictionLabelView",
-                            "text": "Dec 26, 2026",
-                            "alignment": 2,
-                            "textColor": "#8E8E93",
-                            "useBottomMargin": false
-                        }
-                    ]
-                },
-                {
-                    "class": "DepictionMarkdownView",
-                    "markdown": "- Added Open without read receipt to the open chat list\n- Improved performance",
-                    "useSpacing": true
-                },
-                {
-                    "class": "DepictionSeparatorView"
-                },
-                {
                     "class": "DepictionTableButtonView",
-                    "title": "All Versions (10)",
+                    "title": "All Versions (11)",
                     "action": "depiction-https://catchmind24.github.io/depictions/history/KakaoTalk++.json",
                     "tintColor": "#96918C"
                 }

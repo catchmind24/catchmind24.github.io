@@ -15,6 +15,35 @@
             "views": [
                 {
                     "class": "DepictionLabelView",
+                    "text": "1.12.9",
+                    "alignment": 0,
+                    "textColor": "#96918C",
+                    "fontWeight": "semibold",
+                    "useBottomMargin": false
+                },
+                {
+                    "class": "DepictionLabelView",
+                    "text": "Jan 1, 2027",
+                    "alignment": 2,
+                    "textColor": "#8E8E93",
+                    "useBottomMargin": false
+                }
+            ]
+        },
+        {
+            "class": "DepictionMarkdownView",
+            "markdown": "- Added Remove startup animation\n- Fixed home previews showing up in Recently watched",
+            "useSpacing": true
+        },
+        {
+            "class": "DepictionSeparatorView"
+        },
+        {
+            "class": "DepictionStackView",
+            "orientation": "landscape",
+            "views": [
+                {
+                    "class": "DepictionLabelView",
                     "text": "1.12.8",
                     "alignment": 0,
                     "textColor": "#96918C",
