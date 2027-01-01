@@ -1,0 +1,114 @@
+{
+    "minVersion": "0.4",
+    "class": "DepictionTabView",
+    "tagline": "No ads, background play & more",
+    "tintColor": "#96918C",
+    "tabs": [
+        {
+            "tabname": "Details",
+            "class": "DepictionStackView",
+            "tintColor": "#96918C",
+            "views": [
+                {
+                    "class": "DepictionHeaderView",
+                    "title": "Description",
+                    "useBoldText": true
+                },
+                {
+                    "class": "DepictionMarkdownView",
+                    "markdown": "Removes ads from YouTube and keeps videos playing in the background. Features start off; turn them on in Settings › YouTube++.\n\n**Also in YouTube++**\n- **Downloads** — videos, Shorts and playlists, watched in YouTube's Downloads page\n- **Save to device** — videos, Shorts, thumbnails and post photos, to Photos or Files\n- **Default quality** — for Wi-Fi, mobile data, Low Power Mode and Shorts\n- **Playback speed** — up to 5x, with your own default and press-and-hold speed\n- **Player buttons** — quality, speed and PiP\n- **Continue watching** — videos start where you left off on this device\n- **Audio and subtitles** — original audio instead of dubbing, subtitles on foreign videos\n- **More playback** — On-the-go, Jump ahead and adding playlists to the queue\n- **Likes and dislikes** — counts, plus a dislike button in feeds and Shorts. Dislikes are estimates; they and feed counts come from returnyoutubedislike.com, which receives video IDs\n- **Ask before liking** — videos, Shorts, comments and posts\n- **Hide** — Shorts, mixes, members-only videos, end screens, Premium offers and product cards\n- **Feed previews** — a play button on thumbnails, kept out of your watch history\n- **Tabs** — choose, reorder and set the start tab\n- **Comments and posts** — copy or select text\n- **Clean share links**\n- **Remove startup animation**\n- **YouTube++ Settings** — a toggle for each feature, with export and import",
+                    "useSpacing": true,
+                    "tintColor": "#96918C"
+                },
+                {
+                    "class": "DepictionSeparatorView"
+                },
+                {
+                    "class": "DepictionHeaderView",
+                    "title": "Install",
+                    "useBoldText": true
+                },
+                {
+                    "class": "DepictionMarkdownView",
+                    "markdown": "1. Delete the App Store version of YouTube. The IPA can't install over it.\n2. Install the YouTube++ IPA with your signing app and sign in.\n3. To update, install the new IPA over it with the same certificate. Your sign-in and settings stay.",
+                    "useSpacing": true,
+                    "tintColor": "#96918C"
+                },
+                {
+                    "class": "DepictionSeparatorView"
+                },
+                {
+                    "class": "DepictionHeaderView",
+                    "title": "Information",
+                    "useBoldText": true
+                },
+                {
+                    "class": "DepictionTableTextView",
+                    "title": "Developer",
+                    "text": "catchmind"
+                },
+                {
+                    "class": "DepictionTableTextView",
+                    "title": "Compatibility",
+                    "text": "iOS 16.0 or later (IPA: iOS 17.0). Tested on YouTube 21.33.6 and 21.51.1"
+                },
+                {
+                    "class": "DepictionMarkdownView",
+                    "markdown": "Works on rootful, rootless and roothide jailbreaks, or as an IPA without a jailbreak. Use one YouTube tweak at a time.",
+                    "useSpacing": true,
+                    "tintColor": "#96918C"
+                },
+                {
+                    "class": "DepictionSeparatorView"
+                },
+                {
+                    "class": "DepictionTableButtonView",
+                    "title": "Updates",
+                    "action": "https://t.me/catchmind24",
+                    "openExternal": true,
+                    "tintColor": "#96918C"
+                },
+                {
+                    "class": "DepictionTableButtonView",
+                    "title": "IPAs",
+                    "action": "https://t.me/+HGl3y7g8p75kNzFh",
+                    "openExternal": true,
+                    "tintColor": "#96918C"
+                }
+            ]
+        },
+        {
+            "class": "DepictionStackView",
+            "tabname": "Changelog",
+            "tintColor": "#96918C",
+            "views": [
+                {
+                    "class": "DepictionStackView",
+                    "orientation": "landscape",
+                    "views": [
+                        {
+                            "class": "DepictionLabelView",
+                            "text": "1.0.0",
+                            "alignment": 0,
+                            "textColor": "#96918C",
+                            "fontWeight": "semibold",
+                            "useBottomMargin": false
+                        },
+                        {
+                            "class": "DepictionLabelView",
+                            "text": "Jan 2, 2027",
+                            "alignment": 2,
+                            "textColor": "#8E8E93",
+                            "useBottomMargin": false
+                        }
+                    ]
+                },
+                {
+                    "class": "DepictionMarkdownView",
+                    "markdown": "- Initial release",
+                    "useSpacing": true
+                }
+            ]
+        }
+    ]
+}

@@ -163,3 +163,57 @@ Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/00/7a/17007ab7-82
 Name: KakaoTalk++
 Sileodepiction: https://catchmind24.github.io/depictions/KakaoTalk++.json
 
+Package: com.catchmind.youtube++
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: catchmind
+Installed-Size: 2328
+Depends: mobilesubstrate, firmware (>= 16.0)
+Filename: debs/com.catchmind.youtube++_1.0.0_iphoneos-arm.deb
+Size: 581230
+MD5sum: 913e2f2e9c41b74605dce30cf8976549
+SHA1: e396bc7efe2e6bf85c375c49506f5a3001cfd962
+SHA256: fa1b6787add85e8ae97501d288d239f5414a91dfb79ccac8a201bcfaf263fb9b
+Section: Tweaks
+Description: No ads, background play & more
+Author: catchmind
+Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cf/ba/d3/cfbad38b-4063-8c53-7905-955799cb51fa/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg
+Name: YouTube++
+Sileodepiction: https://catchmind24.github.io/depictions/YouTube++.json
+
+Package: com.catchmind.youtube++
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: catchmind
+Installed-Size: 2328
+Depends: mobilesubstrate, firmware (>= 16.0)
+Filename: debs/com.catchmind.youtube++_1.0.0_iphoneos-arm64.deb
+Size: 581792
+MD5sum: 1923a50211b9fb2bc002b0cc0662ceb4
+SHA1: dc467ebe33e73398b0502fed91dd7cf24914f6c3
+SHA256: fd8b27f86638307240075765b7a39a284c128e780b95dad05d30a6b9ff9d2c34
+Section: Tweaks
+Description: No ads, background play & more
+Author: catchmind
+Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cf/ba/d3/cfbad38b-4063-8c53-7905-955799cb51fa/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg
+Name: YouTube++
+Sileodepiction: https://catchmind24.github.io/depictions/YouTube++.json
+
+Package: com.catchmind.youtube++
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: catchmind
+Installed-Size: 2328
+Depends: mobilesubstrate, firmware (>= 16.0)
+Filename: debs/com.catchmind.youtube++_1.0.0_iphoneos-arm64e.deb
+Size: 581016
+MD5sum: d8dd3d9dc4a5a6c0f15cec2027f76eb8
+SHA1: ebfe421eeac3b28451f851528bc2afb07bbc9f39
+SHA256: 5d02e74ec596f275e94379b9ae1e10d367601501976784f749bc08cf8ae9c240
+Section: Tweaks
+Description: No ads, background play & more
+Author: catchmind
+Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cf/ba/d3/cfbad38b-4063-8c53-7905-955799cb51fa/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg
+Name: YouTube++
+Sileodepiction: https://catchmind24.github.io/depictions/YouTube++.json
+
